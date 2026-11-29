@@ -1,0 +1,15 @@
+build/
+*.vcd
+*.fst
+*.asc
+*.bin
+*.json
+*.vvp
+*.o
+*.elf
+*.hex
+obj_dir/
+sim_build/
+__pycache__/
+results.xml
+.DS_Store

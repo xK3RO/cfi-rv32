@@ -13,3 +13,8 @@ sim_build/
 __pycache__/
 results.xml
 .DS_Store
+build/
+sim_build/
+results.xml
+__pycache__/
+.venv/

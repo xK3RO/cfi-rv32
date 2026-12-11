@@ -79,3 +79,22 @@ async def test_overflow(dut):
     assert int(dut.count.value) == DEPTH
     for i in reversed(range(DEPTH)):
         assert await pop(dut, 0x1000 + 4 * i) == (0, CAUSE_NONE)
+
+
+@cocotb.test()
+async def test_reset_clears_stack(dut):
+    """After reset the stack must be empty, so old return addresses can't be reused."""
+    await start(dut)
+    for a in (0x100, 0x200, 0x300):
+        await push(dut, a)
+    assert int(dut.count.value) == 3
+    # pulse reset (active low) like start() does
+    dut.resetn.value = 0
+    await RisingEdge(dut.clk)
+    await RisingEdge(dut.clk)
+    dut.resetn.value = 1
+    await FallingEdge(dut.clk)
+    assert int(dut.count.value) == 0
+    # popping the old top must now be an underflow fault, not a match
+    fault, cause = await pop(dut, 0x300)
+    assert fault == 1

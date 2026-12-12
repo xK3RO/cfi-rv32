@@ -5,8 +5,8 @@ module evn_cfi_top (output led_r, output led_g, output led_b);
     wire clk;
     SB_HFOSC #(.CLKHF_DIV("0b10")) osc (.CLKHFEN(1'b1), .CLKHFPU(1'b1), .CLKHF(clk)); // 12 MHz
 
-    // hold reset for 255 cycles after power-up
-    reg [7:0] rst_cnt = 0;
+    // hold reset ~5 ms after power-up
+    reg [15:0] rst_cnt = 0;   // ~5 ms: let the internal oscillator settle
     wire resetn = &rst_cnt;
     always @(posedge clk) if (!resetn) rst_cnt <= rst_cnt + 1;
 
@@ -62,7 +62,7 @@ module evn_cfi_top (output led_r, output led_g, output led_b);
     SB_RGBA_DRV #(.CURRENT_MODE("0b1"), .RGB0_CURRENT("0b000001"),
                   .RGB1_CURRENT("0b000001"), .RGB2_CURRENT("0b000001")) rgb (
         .CURREN(1'b1), .RGBLEDEN(1'b1),
-        .RGB0PWM(1'b0),                        // blue
+        .RGB0PWM(err),                        // blue
         .RGB1PWM(done),// green
         .RGB2PWM(fault_seen),                 // red
         .RGB0(led_b), .RGB1(led_g), .RGB2(led_r));

@@ -1,7 +1,7 @@
 // EVN top: PicoRV32 + shadow stack running firmware/attack from on-chip RAM.
 // LED: red = CFI fault seen, green = finished clean, blue = trap/bad access.
 // Build with -DCFI_OFF for the "CFI disabled" bitstream.
-module evn_cfi_top (output led_r, output led_g, output led_b);
+module evn_cfi_top (output led_r, output led_g, output led_b, output reg trig = 0);
     wire clk;
     SB_HFOSC #(.CLKHF_DIV("0b10")) osc (.CLKHFEN(1'b1), .CLKHFPU(1'b1), .CLKHF(clk)); // 12 MHz
 
@@ -41,6 +41,7 @@ module evn_cfi_top (output led_r, output led_g, output led_b);
     always @(posedge clk) begin
         mem_ready <= 0;
         if (resetn && trap) err <= 1;
+        if (cfi_fault) trig <= 0;          // fault: drop the Husky trigger
         if (mem_valid && !mem_ready && !done && !err) begin
             if (mem_addr < 32'h0000_1000) begin
                 mem_ready <= 1;
@@ -51,6 +52,9 @@ module evn_cfi_top (output led_r, output led_g, output led_b);
                 if (mem_wstrb[3]) memory[mem_addr[11:2]][31:24] <= mem_wdata[31:24];
             end else if (mem_addr == 32'h1000_0000) begin
                 mem_ready <= 1;          // UART write: ignored on the board
+            end else if (mem_addr == 32'h3000_0000) begin
+                mem_ready <= 1;          // Husky trigger pin: bit 0 = level
+                if (mem_wstrb[0]) trig <= mem_wdata[0];
             end else if (mem_addr == 32'h2000_0000) begin
                 done <= 1;               // finished: stop answering, so the CPU freezes here
             end else begin

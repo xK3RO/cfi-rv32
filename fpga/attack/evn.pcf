@@ -1,3 +1,4 @@
 set_io led_b 39
 set_io led_g 40
 set_io led_r 41
+set_io trig 2

@@ -10,10 +10,11 @@ module tb_top;
         $display("cycle %0d: store addr=%08x data=%08x", cyc, dut.mem_addr, dut.mem_wdata);
     always @(posedge dut.err)
         $display("cycle %0d: ERROR  addr=%08x wstrb=%b instr=%b trap=%b pc=%08x", cyc, dut.mem_addr, dut.mem_wstrb, dut.mem_instr, dut.trap, dut.cpu.reg_pc);
+    always @(dut.trig) $display("t=%0t ns: TRIG=%b", $time, dut.trig);
     always @(posedge dut.done)
         $display("cycle %0d: DONE", cyc);
     initial begin
-        #200_000;
+        #8_000_000;
         $display("END: fault_seen=%b done=%b err=%b", dut.fault_seen, dut.done, dut.err);
         $finish;
     end

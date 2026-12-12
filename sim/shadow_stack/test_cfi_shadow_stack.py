@@ -97,4 +97,4 @@ async def test_reset_clears_stack(dut):
     assert int(dut.count.value) == 0
     # popping the old top must now be an underflow fault, not a match
     fault, cause = await pop(dut, 0x300)
-    assert fault == 1
+    assert (fault, cause) == (1, CAUSE_UNDERFLOW)

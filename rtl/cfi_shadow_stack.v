@@ -8,6 +8,7 @@ module cfi_shadow_stack #(
     input  wire [31:0] push_addr,
     input  wire        pop_valid,
     input  wire [31:0] pop_addr,
+    input  wire        cfi_enable,   // 1 = CFI on, 0 = off (same bitstream for attack tests)
     output reg         fault,
     output reg  [1:0]  fault_cause,
     output reg  [DEPTH_LOG2:0] count
@@ -31,18 +32,18 @@ module cfi_shadow_stack #(
             count <= 0;
         end else if (pop_valid) begin
             if (is_empty) begin
-                fault       <= 1'b1;
+                fault       <= cfi_enable;
                 fault_cause <= CAUSE_UNDERFLOW;
             end else begin
                 count <= count - 1'b1;
                 if (top_value != pop_addr) begin
-                    fault       <= 1'b1;
+                    fault       <= cfi_enable;
                     fault_cause <= CAUSE_MISMATCH;
                 end
             end
         end else if (push_valid) begin
             if (is_full) begin
-                fault       <= 1'b1;
+                fault       <= cfi_enable;
                 fault_cause <= CAUSE_OVERFLOW;
             end else begin
                 stack_mem[count[DEPTH_LOG2-1:0]] <= push_addr;

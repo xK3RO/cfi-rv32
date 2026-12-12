@@ -6,6 +6,7 @@ CAUSE_NONE, CAUSE_MISMATCH, CAUSE_UNDERFLOW, CAUSE_OVERFLOW = 0, 1, 2, 3
 DEPTH = 16
 
 async def start(dut):
+    dut.cfi_enable.value = 1
     cocotb.start_soon(Clock(dut.clk, 10, "ns").start())
     dut.push_valid.value = 0
     dut.push_addr.value = 0
@@ -98,3 +99,14 @@ async def test_reset_clears_stack(dut):
     # popping the old top must now be an underflow fault, not a match
     fault, cause = await pop(dut, 0x300)
     assert (fault, cause) == (1, CAUSE_UNDERFLOW)
+
+
+
+@cocotb.test()
+async def test_disabled_never_faults(dut):
+    """With CFI off, a bad return goes through with no fault (the attack baseline)."""
+    await start(dut)
+    dut.cfi_enable.value = 0
+    await push(dut, 0x100)
+    fault, cause = await pop(dut, 0x999)
+    assert fault == 0

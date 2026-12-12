@@ -2674,7 +2674,7 @@ module picorv32_axi #(
 		.mem_rdata      (mem_rdata      )
 	);
 
-	picorv32 #(
+	picorv32_cfi #(
 		.ENABLE_COUNTERS     (ENABLE_COUNTERS     ),
 		.ENABLE_COUNTERS64   (ENABLE_COUNTERS64   ),
 		.ENABLE_REGS_16_31   (ENABLE_REGS_16_31   ),
@@ -2938,7 +2938,7 @@ module picorv32_wb #(
 	assign clk = wb_clk_i;
 	assign resetn = ~wb_rst_i;
 
-	picorv32 #(
+	picorv32_cfi #(
 		.ENABLE_COUNTERS     (ENABLE_COUNTERS     ),
 		.ENABLE_COUNTERS64   (ENABLE_COUNTERS64   ),
 		.ENABLE_REGS_16_31   (ENABLE_REGS_16_31   ),

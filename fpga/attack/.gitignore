@@ -3,3 +3,7 @@
 *.bin
 *.log
 diag/tb
+diag/tbb
+diag/tbs
+diag/tbs*
+diag/synth*.v

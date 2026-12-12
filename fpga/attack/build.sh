@@ -1,4 +1,5 @@
 #!/bin/sh
+python3 ~/cfi-rv32/scripts/pad_hex.py ~/cfi-rv32/sim/attack/build/attack.hex || exit 1
 # usage: ./build.sh on   or   ./build.sh off
 set -e
 DEF=""; [ "$1" = "off" ] && DEF="-DCFI_OFF"

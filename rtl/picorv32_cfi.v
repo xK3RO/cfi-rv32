@@ -1948,6 +1948,12 @@ module picorv32_cfi #(
 			cpu_state <= cpu_state_trap;
 		end
 
+		// CFI: a failed return check freezes the core, so not one
+		// instruction at the attacker's target ever executes.
+		if (resetn && cfi_fault)
+			cpu_state <= cpu_state_trap;
+
+
 		if (!resetn || mem_done) begin
 			mem_do_prefetch <= 0;
 			mem_do_rinst <= 0;

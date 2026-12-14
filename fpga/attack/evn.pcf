@@ -2,3 +2,9 @@ set_io led_b 39
 set_io led_g 40
 set_io led_r 41
 set_io trig 2
+set_io clk 37
+set_io -pullup yes rst_n_in 31
+set_io -pullup yes cfi_en_in 38
+set_io fault_out 26
+set_io evil_out 27
+set_io done_out 32

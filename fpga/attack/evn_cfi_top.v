@@ -1,20 +1,31 @@
 // EVN top: PicoRV32 + shadow stack running firmware/attack from on-chip RAM.
 // LED: red = CFI fault seen, green = finished clean, blue = trap/bad access.
-// Build with -DCFI_OFF for the "CFI disabled" bitstream.
-module evn_cfi_top (output led_r, output led_g, output led_b, output reg trig = 0);
-    wire clk;
-    SB_HFOSC #(.CLKHF_DIV("0b10")) osc (.CLKHFEN(1'b1), .CLKHFPU(1'b1), .CLKHF(clk)); // 12 MHz
+// CFI on/off comes from cfi_en_in (Husky PDIC), sampled during reset: one bitstream.
+module evn_cfi_top (input clk, input rst_n_in, input cfi_en_in,
+                    output led_r, output led_g, output led_b, output reg trig = 0,
+                    output fault_out, output evil_out, output done_out);
+    // clk now comes from the Husky (HS2) on pin 37, so the Husky can glitch it.
 
-    // hold reset ~5 ms after power-up
-    reg [15:0] rst_cnt = 0;   // ~5 ms: let the internal oscillator settle
+    // rst_n_in comes from the Husky, not from our clock, so pass it through
+    // two flip-flops first (avoids metastability).
+    reg [1:0] rst_sync = 0;
+    always @(posedge clk) rst_sync <= {rst_sync[0], rst_n_in};
+
+    // hold reset ~5 ms after the Husky releases nRST
+    reg [15:0] rst_cnt = 0;
     wire resetn = &rst_cnt;
-    always @(posedge clk) if (!resetn) rst_cnt <= rst_cnt + 1;
+    always @(posedge clk)
+        if (!rst_sync[1])  rst_cnt <= 0;
+        else if (!resetn)  rst_cnt <= rst_cnt + 1;
 
-`ifdef CFI_OFF
-    wire cfi_enable = 1'b0;
-`else
-    wire cfi_enable = 1'b1;
-`endif
+    // CFI on/off from the Husky's PDIC pin. Synchronized, and only sampled
+    // while in reset, so it cannot change in the middle of a run.
+    reg [1:0] cfi_sync = 0;
+    reg cfi_enable = 1;
+    always @(posedge clk) begin
+        cfi_sync <= {cfi_sync[0], cfi_en_in};
+        if (!resetn) cfi_enable <= cfi_sync[1];
+    end
 
     wire mem_valid, mem_instr, trap, cfi_fault;
     reg  mem_ready = 0;
@@ -32,12 +43,14 @@ module evn_cfi_top (output led_r, output led_g, output led_b, output reg trig = 
 
     // the fault is a 1-cycle pulse, so latch it for the LED
     reg fault_seen = 0;
-    always @(posedge clk) if (cfi_fault) fault_seen <= 1;
+    always @(posedge clk)
+        if (!resetn)        fault_seen <= 0;
+        else if (cfi_fault) fault_seen <= 1;
 
     // 4 KB RAM, same memory map as the testbench
     reg [31:0] memory [0:1023];
     initial $readmemh("../../sim/attack/build/attack.hex", memory);
-    reg done = 0, err = 0;
+    reg done = 0, err = 0, evil = 0;
     always @(posedge clk) begin
         mem_ready <= 0;
         if (resetn && trap) err <= 1;
@@ -51,7 +64,8 @@ module evn_cfi_top (output led_r, output led_g, output led_b, output reg trig = 
                 if (mem_wstrb[2]) memory[mem_addr[11:2]][23:16] <= mem_wdata[23:16];
                 if (mem_wstrb[3]) memory[mem_addr[11:2]][31:24] <= mem_wdata[31:24];
             end else if (mem_addr == 32'h1000_0000) begin
-                mem_ready <= 1;          // UART write: ignored on the board
+                mem_ready <= 1;          // UART write
+                if (mem_wstrb[0] && mem_wdata[7:0] == 8'h58) evil <= 1;  // 'X' = evil ran
             end else if (mem_addr == 32'h3000_0000) begin
                 mem_ready <= 1;          // Husky trigger pin: bit 0 = level
                 if (mem_wstrb[0]) trig <= mem_wdata[0];
@@ -60,6 +74,9 @@ module evn_cfi_top (output led_r, output led_g, output led_b, output reg trig = 
             end else begin
                 err <= 1;
             end
+        end
+        if (!resetn) begin           // last assignment wins: reset clears everything
+            done <= 0; err <= 0; evil <= 0; trig <= 0;
         end
     end
 
@@ -70,4 +87,8 @@ module evn_cfi_top (output led_r, output led_g, output led_b, output reg trig = 
         .RGB1PWM(done),// green
         .RGB2PWM(fault_seen),                 // red
         .RGB0(led_b), .RGB1(led_g), .RGB2(led_r));
+
+    assign fault_out = fault_seen;
+    assign evil_out  = evil;
+    assign done_out  = done;
 endmodule

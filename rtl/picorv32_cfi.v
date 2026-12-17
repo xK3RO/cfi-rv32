@@ -89,7 +89,7 @@ module picorv32_cfi #(
 ) (
 	input clk, resetn,
 	input cfi_enable,   // CFI on/off switch
-	output cfi_fault,   // pulses 1 on a bad return
+	output cfi_fault,   // pulses 1 on a bad return or a bad indirect-jump landing
 	output reg trap,
 
 	output reg        mem_valid,
@@ -2186,6 +2186,7 @@ module picorv32_cfi #(
 	wire cfi_pop = resetn && cpu_state == cpu_state_fetch && latched_branch && latched_store && cfi_is_ret;
 	wire [31:0] cfi_target = (latched_stalu ? alu_out_q : reg_out) & ~32'd1;
 
+	wire cfi_ss_fault;
 	cfi_shadow_stack cfi_ss (
 		.clk        (clk),
 		.resetn     (resetn),
@@ -2194,10 +2195,47 @@ module picorv32_cfi #(
 		.pop_valid  (cfi_pop),
 		.pop_addr   (cfi_target),
 		.cfi_enable (cfi_enable),
-		.fault      (cfi_fault),
+		.fault      (cfi_ss_fault),
 		.fault_cause(),
 		.count      ()
 	);
+
+	// ---------------- CFI landing pad (Zicfilp) hookup ----------------
+	// An indirect jump is JALR whose rs1 is not x1/x5 (returns, checked by the
+	// shadow stack) and not x7 (reserved for software-checked jumps).
+	// Same timing as cfi_pop: first fetch cycle after the taken JALR.
+	wire cfi_is_indirect = instr_jalr && decoded_rs1 != 1 && decoded_rs1 != 5 && decoded_rs1 != 7;
+	wire cfi_lp_jump = resetn && cpu_state == cpu_state_fetch && latched_branch && latched_store && cfi_is_indirect;
+
+	// The instruction word arriving from memory for the next fetch.
+	wire cfi_lp_fetch = mem_do_rinst && mem_done;
+
+	// Copy of x7[31:12]: the caller loads the expected label into x7.
+	// Snooped from the same register-file write as the shadow stack push.
+	reg [19:0] cfi_x7_label;
+	always @(posedge clk) begin
+		if (!resetn)
+			cfi_x7_label <= 20'd0;
+		else if (cpuregs_write && latched_rd == 7)
+			cfi_x7_label <= cpuregs_wrdata[31:12];
+	end
+
+	wire cfi_lp_fault;
+	cfi_landing_pad cfi_lp (
+		.clk          (clk),
+		.resetn       (resetn),
+		.cfi_enable   (cfi_enable),
+		.indirect_jump(cfi_lp_jump),
+		.fetch_valid  (cfi_lp_fetch),
+		.fetch_insn   (mem_rdata_latched),
+		.fetch_pc     (reg_pc),
+		.x7_label     (cfi_x7_label),
+		.fault        (cfi_lp_fault),
+		.fault_cause  ()
+	);
+
+	// Either checker can raise the CFI fault; both go to cpu_state_trap.
+	assign cfi_fault = cfi_ss_fault | cfi_lp_fault;
 
 endmodule
 

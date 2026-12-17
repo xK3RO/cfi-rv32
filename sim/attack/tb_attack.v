@@ -31,7 +31,11 @@ module tb_attack;
     integer trig_rise = -1, trig_fall = -1, fault_cycle = -1;
     always @(posedge clk) if (cfi_fault && fault_cycle < 0) fault_cycle = cycles;
     reg [31:0] memory [0:1023];
-    initial $readmemh("build/attack.hex", memory);
+    reg [8*64-1:0] hexfile;   // +HEX=build/other.hex picks another program
+    initial begin
+        if (!$value$plusargs("HEX=%s", hexfile)) hexfile = "build/attack.hex";
+        $readmemh(hexfile, memory);
+    end
     always @(posedge clk) begin
         mem_ready <= 0;
         if (mem_valid && !mem_ready) begin
@@ -66,7 +70,7 @@ module tb_attack;
     // With CFI on, the core traps on the bad return. That is the expected result.
     always @(posedge clk) if (resetn && trap) begin
         if (cfi_en && faults > 0 && !evil)
-            $display("\nPASS: CFI caught the smashed return (fault at cycle %0d, +%0d after trig; trap at cycle %0d)", fault_cycle, fault_cycle - trig_rise, cycles);
+            $display("\nPASS: CFI caught the attack (fault at cycle %0d, +%0d after trig; trap at cycle %0d)", fault_cycle, fault_cycle - trig_rise, cycles);
         else
             $display("\nFAIL: unexpected trap at cycle %0d (CFI=%0d, faults=%0d)", cycles, cfi_en, faults);
         $finish;

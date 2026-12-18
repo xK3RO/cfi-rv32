@@ -4,17 +4,31 @@
 module evn_cfi_top (input clk, input rst_n_in, input cfi_en_in,
                     output led_r, output led_g, output led_b, output reg trig = 0,
                     output fault_out, output evil_out, output done_out);
-    // clk now comes from the Husky (HS2) on pin 37, so the Husky can glitch it.
+    // clk comes from the Husky (HS2) on pin 37, so the Husky can glitch it.
+    // STANDALONE build (no wires): use the EVN's own 12 MHz oscillator instead,
+    // and fix CFI on/off at build time (CFI_OFF), since pin 38 is not wired.
+    wire cclk;
+`ifdef STANDALONE
+    SB_HFOSC #(.CLKHF_DIV("0b10")) osc (.CLKHFEN(1'b1), .CLKHFPU(1'b1), .CLKHF(cclk)); // 48/4 = 12 MHz
+  `ifdef CFI_OFF
+    wire cfi_pin = 1'b0;
+  `else
+    wire cfi_pin = 1'b1;
+  `endif
+`else
+    assign cclk = clk;
+    wire cfi_pin = cfi_en_in;
+`endif
 
     // rst_n_in comes from the Husky, not from our clock, so pass it through
     // two flip-flops first (avoids metastability).
     reg [1:0] rst_sync = 0;
-    always @(posedge clk) rst_sync <= {rst_sync[0], rst_n_in};
+    always @(posedge cclk) rst_sync <= {rst_sync[0], rst_n_in};
 
     // hold reset ~5 ms after the Husky releases nRST
     reg [15:0] rst_cnt = 0;
     wire resetn = &rst_cnt;
-    always @(posedge clk)
+    always @(posedge cclk)
         if (!rst_sync[1])  rst_cnt <= 0;
         else if (!resetn)  rst_cnt <= rst_cnt + 1;
 
@@ -22,8 +36,8 @@ module evn_cfi_top (input clk, input rst_n_in, input cfi_en_in,
     // while in reset, so it cannot change in the middle of a run.
     reg [1:0] cfi_sync = 0;
     reg cfi_enable = 1;
-    always @(posedge clk) begin
-        cfi_sync <= {cfi_sync[0], cfi_en_in};
+    always @(posedge cclk) begin
+        cfi_sync <= {cfi_sync[0], cfi_pin};
         if (!resetn) cfi_enable <= cfi_sync[1];
     end
 
@@ -34,7 +48,7 @@ module evn_cfi_top (input clk, input rst_n_in, input cfi_en_in,
     reg  [31:0] mem_rdata = 0;
 
     picorv32_cfi cpu (
-        .clk(clk), .resetn(resetn), .trap(trap),
+        .clk(cclk), .resetn(resetn), .trap(trap),
         .cfi_enable(cfi_enable), .cfi_fault(cfi_fault),
         .mem_valid(mem_valid), .mem_instr(mem_instr), .mem_ready(mem_ready),
         .mem_addr(mem_addr), .mem_wdata(mem_wdata), .mem_wstrb(mem_wstrb), .mem_rdata(mem_rdata),
@@ -43,15 +57,20 @@ module evn_cfi_top (input clk, input rst_n_in, input cfi_en_in,
 
     // the fault is a 1-cycle pulse, so latch it for the LED
     reg fault_seen = 0;
-    always @(posedge clk)
+    always @(posedge cclk)
         if (!resetn)        fault_seen <= 0;
         else if (cfi_fault) fault_seen <= 1;
 
     // 4 KB RAM, same memory map as the testbench
     reg [31:0] memory [0:1023];
+    // which program goes in RAM: FPTR = function-pointer (landing pad) attack
+`ifdef FPTR
+    initial $readmemh("../../sim/attack/build/fptr.hex", memory);
+`else
     initial $readmemh("../../sim/attack/build/attack.hex", memory);
+`endif
     reg done = 0, err = 0, evil = 0;
-    always @(posedge clk) begin
+    always @(posedge cclk) begin
         mem_ready <= 0;
         if (resetn && trap) err <= 1;
         if (cfi_fault) trig <= 0;          // fault: drop the Husky trigger

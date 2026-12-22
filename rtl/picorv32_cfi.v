@@ -2187,7 +2187,12 @@ module picorv32_cfi #(
 	wire [31:0] cfi_target = (latched_stalu ? alu_out_q : reg_out) & ~32'd1;
 
 	wire cfi_ss_fault;
+	// Block RAM version by default; -DSS_FF picks the flip-flop version.
+`ifdef SS_FF
 	cfi_shadow_stack cfi_ss (
+`else
+	cfi_shadow_stack_bram cfi_ss (
+`endif
 		.clk        (clk),
 		.resetn     (resetn),
 		.push_valid (cfi_push),

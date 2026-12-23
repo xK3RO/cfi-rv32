@@ -47,9 +47,18 @@ module evn_cfi_top (input clk, input rst_n_in, input cfi_en_in,
     wire [3:0]  mem_wstrb;
     reg  [31:0] mem_rdata = 0;
 
+    // STOCK build: the unmodified PicoRV32, with everything else in this file
+    // unchanged (same RAM, pins, clock, reset and trigger), for a fair
+    // area and Fmax comparison. It has no CFI, so cfi_fault is always 0.
+`ifdef STOCK
+    assign cfi_fault = 1'b0;
+    picorv32 cpu (
+        .clk(cclk), .resetn(resetn), .trap(trap),
+`else
     picorv32_cfi cpu (
         .clk(cclk), .resetn(resetn), .trap(trap),
         .cfi_enable(cfi_enable), .cfi_fault(cfi_fault),
+`endif
         .mem_valid(mem_valid), .mem_instr(mem_instr), .mem_ready(mem_ready),
         .mem_addr(mem_addr), .mem_wdata(mem_wdata), .mem_wstrb(mem_wstrb), .mem_rdata(mem_rdata),
         .pcpi_wr(1'b0), .pcpi_rd(32'b0), .pcpi_wait(1'b0), .pcpi_ready(1'b0), .irq(32'b0)

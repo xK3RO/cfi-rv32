@@ -21,11 +21,11 @@ Both test attacks are caught on the iCE40UP5K-B-EVN board. With CFI off, both su
 
 | Build | Logic cells | Block RAMs | Median Fmax (5 seeds) |
 |---|---|---|---|
-| Stock PicoRV32 | 1922 | 12 | 26.37 MHz |
+| Stock PicoRV32 | 1952 | 12 | 25.47 MHz |
 | CFI, shadow stack in flip-flops | 3034 | 12 | 23.35 MHz |
 | CFI, shadow stack in block RAM | 2156 | 14 | 27.07 MHz |
 
-The stock build uses a simpler top file, so the comparison with stock is approximate. Details are in [results/](results/).
+All three builds use the same top file, RAM, pins and clock. Details are in [results/](results/).
 
 ## Repository layout
 
@@ -42,7 +42,7 @@ The stock build uses a simpler top file, so the comparison with stock is approxi
 - [x] Shadow stack and landing pads in the core
 - [x] Both attacks caught in simulation and on hardware
 - [x] Shadow stack moved to block RAM
-- [ ] Stock core built in the same top file for a fair area comparison
+- [x] Stock core built in the same top file for a fair area comparison
 - [ ] Clock glitching with a ChipWhisperer Husky
 - [ ] Hardened check, tested with the same glitches
 - [ ] Power measurements and formal proof

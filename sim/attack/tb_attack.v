@@ -4,6 +4,7 @@ module tb_attack;
     reg clk = 0, resetn = 1;
     always #5 clk = ~clk;
     integer cycles = 0, faults = 0, cfi_en = 1;
+    integer glitch = 0, glitched = 0;   // +GLITCH= option, see below
     reg cfi_enable;
     initial begin
         if (!$value$plusargs("CFI=%d", cfi_en)) cfi_en = 1;
@@ -57,7 +58,8 @@ module tb_attack;
                 if (!mem_wdata[0] && trig) begin trig_fall = cycles; $display("TRIG low at cycle %0d (+%0d after trig)", cycles, cycles - trig_rise); end
             end else if (mem_addr == 32'h2000_0000 && mem_wstrb != 0) begin
                 $display("\nDONE: CFI=%0d, faults=%0d, cycles=%0d", cfi_en, faults, cycles);
-                if (cfi_en)    $display("FAIL: CFI on but the program finished (no trap)");
+                if (cfi_en && glitch == 2 && evil) $display("BYPASS (expected for GLITCH=2): without the lock, one missed trap let the attack through");
+                else if (cfi_en) $display("FAIL: CFI on but the program finished (no trap)");
                 else if (evil) $display("PASS (expected for CFI=0): attack reached evil");
                 else           $display("FAIL: CFI off but evil never ran");
                 $finish;
@@ -67,6 +69,24 @@ module tb_attack;
         end
     end
     initial begin #1 resetn = 0; repeat (10) @(posedge clk); resetn = 1; end
+
+    // Simulated glitch on the trap (+GLITCH=1 or 2, CFI=1 only):
+    //   1 = the core misses the trap on the fault's own clock edge;
+    //       the lock should send it to trap one cycle later.
+    //   2 = same, and the lock is switched off (how the core behaved
+    //       before the lock), so the attack is expected to get through.
+    initial begin
+        if (!$value$plusargs("GLITCH=%d", glitch)) glitch = 0;
+        if (glitch == 2) force cpu.cfi_locked = 1'b0;
+    end
+    always @(negedge clk) begin
+        if (glitched == 1) begin release cpu.cfi_trap_req; glitched = 2; end
+        if (glitch > 0 && glitched == 0 && cfi_fault) begin
+            force cpu.cfi_trap_req = 1'b0;     // this edge misses the trap
+            glitched = 1;
+            $display("GLITCH: trap request blocked for the edge after cycle %0d", cycles);
+        end
+    end
     // With CFI on, the core traps on the bad return. That is the expected result.
     always @(posedge clk) if (resetn && trap) begin
         if (cfi_en && faults > 0 && !evil)

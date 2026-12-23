@@ -90,6 +90,7 @@ module picorv32_cfi #(
 	input clk, resetn,
 	input cfi_enable,   // CFI on/off switch
 	output cfi_fault,   // pulses 1 on a bad return or a bad indirect-jump landing
+	output cfi_locked,  // stays 1 from the first CFI fault until reset
 	output reg trap,
 
 	output reg        mem_valid,
@@ -160,6 +161,7 @@ module picorv32_cfi #(
 	output reg        trace_valid,
 	output reg [35:0] trace_data
 );
+	wire cfi_trap_req;   // CFI: send the core to trap (driven at the end of this module)
 	localparam integer irq_timer = 0;
 	localparam integer irq_ebreak = 1;
 	localparam integer irq_buserror = 2;
@@ -1950,7 +1952,9 @@ module picorv32_cfi #(
 
 		// CFI: a failed return check freezes the core, so not one
 		// instruction at the attacker's target ever executes.
-		if (resetn && cfi_fault)
+		// cfi_trap_req stays 1 while the lock is set, so the core is sent
+		// to trap again on every cycle, not just on the fault's one edge.
+		if (resetn && cfi_trap_req)
 			cpu_state <= cpu_state_trap;
 
 
@@ -2241,6 +2245,19 @@ module picorv32_cfi #(
 
 	// Either checker can raise the CFI fault; both go to cpu_state_trap.
 	assign cfi_fault = cfi_ss_fault | cfi_lp_fault;
+
+	// Sticky two-rail lock: once a fault is seen, keep requesting the trap
+	// on every cycle until reset (see rtl/cfi_fault_lock.v).
+	cfi_fault_lock cfi_lock (
+		.clk     (clk),
+		.resetn  (resetn),
+		.fault_in(cfi_fault),
+		.locked  (cfi_locked)
+	);
+
+	// The fault itself traps on its own cycle (same timing as before);
+	// the lock repeats the request on every cycle after it.
+	assign cfi_trap_req = cfi_fault | cfi_locked;
 
 endmodule
 

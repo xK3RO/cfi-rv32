@@ -1,1 +1,52 @@
 # cfi-rv32
+
+Hardware control-flow integrity (CFI) for a small RISC-V core. This project adds a shadow stack and landing pads, based on the RISC-V Zicfiss and Zicfilp extensions, to [PicoRV32](https://github.com/YosysHQ/picorv32) on a Lattice iCE40 UP5K FPGA.
+
+**Research question:** these protections were designed to stop software attacks. Do they still work when the chip is physically glitched, and what does it cost to harden them?
+
+## How it works
+
+- **Shadow stack:** each call saves its return address in a separate 16-entry stack in block RAM. Each return is checked against it.
+- **Landing pads:** an indirect jump must land on a landing pad instruction with the right label.
+- **On a violation:** the core raises a fault and traps.
+
+## Results so far
+
+Both test attacks are caught on the iCE40UP5K-B-EVN board. With CFI off, both succeed.
+
+| Attack | CFI on | CFI off |
+|---|---|---|
+| Overwritten return address | caught | succeeds |
+| Overwritten function pointer | caught | succeeds |
+
+| Build | Logic cells | Block RAMs | Median Fmax (5 seeds) |
+|---|---|---|---|
+| Stock PicoRV32 | 1922 | 12 | 26.37 MHz |
+| CFI, shadow stack in flip-flops | 3034 | 12 | 23.35 MHz |
+| CFI, shadow stack in block RAM | 2156 | 14 | 27.07 MHz |
+
+The stock build uses a simpler top file, so the comparison with stock is approximate. Details are in [results/](results/).
+
+## Repository layout
+
+| Folder | Contents |
+|---|---|
+| `rtl/` | Modified core, shadow stack and landing pad modules |
+| `firmware/` | Test programs for the two attacks |
+| `sim/` | Simulation testbenches (Icarus Verilog, cocotb) |
+| `fpga/` | FPGA builds for the EVN board (Yosys, nextpnr, icestorm) |
+| `results/` | Measured area, speed and hardware results |
+
+## Status
+
+- [x] Shadow stack and landing pads in the core
+- [x] Both attacks caught in simulation and on hardware
+- [x] Shadow stack moved to block RAM
+- [ ] Stock core built in the same top file for a fair area comparison
+- [ ] Clock glitching with a ChipWhisperer Husky
+- [ ] Hardened check, tested with the same glitches
+- [ ] Power measurements and formal proof
+
+## Credits
+
+PicoRV32 is by Claire Xenia Wolf and is released under the ISC license.

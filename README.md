@@ -42,6 +42,7 @@ All three builds use the same top file, RAM, pins and clock. Details are in [res
 - [x] Shadow stack and landing pads in the core
 - [x] Both attacks caught in simulation and on hardware
 - [x] Shadow stack moved to block RAM
+- [x] Sticky fault lock added and checked on the EVN board (not glitched yet)
 - [x] Stock core built in the same top file for a fair area comparison
 - [ ] Clock glitching with a ChipWhisperer Husky
 - [ ] Hardened check, tested with the same glitches

@@ -32,16 +32,17 @@ module evn_cfi_top (input clk, input rst_n_in, input cfi_en_in,
         if (!rst_sync[1])  rst_cnt <= 0;
         else if (!resetn)  rst_cnt <= rst_cnt + 1;
 
-    // CFI on/off from the Husky's PDIC pin. Synchronized, and only sampled
-    // while in reset, so it cannot change in the middle of a run.
-    reg [1:0] cfi_sync = 0;
-    reg cfi_enable = 1;
-    always @(posedge cclk) begin
-        cfi_sync <= {cfi_sync[0], cfi_pin};
-        if (!resetn) cfi_enable <= cfi_sync[1];
-    end
+    // CFI on/off from the Husky's PDIC pin, synchronized. The core reads it
+    // only while in reset and stores it as an 8-bit code
+    // (rtl/cfi_enable_code.v), so it cannot change in the middle of a run.
+    // Starting value 01: in the osc builds cfi_pin is a constant, and a start
+    // value equal to it would let synthesis remove the switch (and, for off,
+    // all of the CFI logic). Reset is much longer than the 2 cycles it lasts.
+    reg [1:0] cfi_sync = 2'b01;
+    always @(posedge cclk) cfi_sync <= {cfi_sync[0], cfi_pin};
+    wire cfi_enable = cfi_sync[1];
 
-    wire mem_valid, mem_instr, trap, cfi_fault;
+    wire mem_valid, mem_instr, trap, cfi_fault, cfi_locked;
     reg  mem_ready = 0;
     wire [31:0] mem_addr, mem_wdata;
     wire [3:0]  mem_wstrb;
@@ -52,23 +53,25 @@ module evn_cfi_top (input clk, input rst_n_in, input cfi_en_in,
     // area and Fmax comparison. It has no CFI, so cfi_fault is always 0.
 `ifdef STOCK
     assign cfi_fault = 1'b0;
+    assign cfi_locked = 1'b0;
     picorv32 cpu (
         .clk(cclk), .resetn(resetn), .trap(trap),
 `else
     picorv32_cfi cpu (
         .clk(cclk), .resetn(resetn), .trap(trap),
-        .cfi_enable(cfi_enable), .cfi_fault(cfi_fault),
+        .cfi_enable(cfi_enable), .cfi_fault(cfi_fault), .cfi_locked(cfi_locked),
 `endif
         .mem_valid(mem_valid), .mem_instr(mem_instr), .mem_ready(mem_ready),
         .mem_addr(mem_addr), .mem_wdata(mem_wdata), .mem_wstrb(mem_wstrb), .mem_rdata(mem_rdata),
         .pcpi_wr(1'b0), .pcpi_rd(32'b0), .pcpi_wait(1'b0), .pcpi_ready(1'b0), .irq(32'b0)
     );
 
-    // the fault is a 1-cycle pulse, so latch it for the LED
+    // the fault is a 1-cycle pulse, so latch it for the LED. cfi_locked is
+    // included so a corrupted enable code also shows as detected (red).
     reg fault_seen = 0;
     always @(posedge cclk)
-        if (!resetn)        fault_seen <= 0;
-        else if (cfi_fault) fault_seen <= 1;
+        if (!resetn)                      fault_seen <= 0;
+        else if (cfi_fault | cfi_locked) fault_seen <= 1;
 
     // 4 KB RAM, same memory map as the testbench
     reg [31:0] memory [0:1023];

@@ -88,7 +88,7 @@ module picorv32_cfi #(
 	parameter [31:0] STACKADDR = 32'h ffff_ffff
 ) (
 	input clk, resetn,
-	input cfi_enable,   // CFI on/off switch
+	input cfi_enable,   // CFI on/off switch (read only during reset, stored as an 8-bit code)
 	output cfi_fault,   // pulses 1 on a bad return or a bad indirect-jump landing
 	output cfi_locked,  // stays 1 from the first CFI fault until reset
 	output reg trap,
@@ -2177,6 +2177,19 @@ module picorv32_cfi #(
 	end
 `endif
 
+	// ---------------- CFI enable (8-bit code) ----------------
+	// The one-bit cfi_enable input is read only during reset and stored as
+	// an 8-bit code (see rtl/cfi_enable_code.v). Only the exact OFF code
+	// turns CFI off; a corrupted code keeps CFI on and trips the fault lock.
+	wire cfi_on, cfi_en_bad;
+	cfi_enable_code cfi_en (
+		.clk      (clk),
+		.resetn   (resetn),
+		.enable_in(cfi_enable),
+		.cfi_on   (cfi_on),
+		.bad      (cfi_en_bad)
+	);
+
 	// ---------------- CFI shadow stack hookup ----------------
 	// A ret is JALR with rd = x0 and rs1 = x1 or x5 (both link registers).
 	wire cfi_is_ret = instr_jalr && decoded_rd == 0 && (decoded_rs1 == 1 || decoded_rs1 == 5);
@@ -2203,7 +2216,7 @@ module picorv32_cfi #(
 		.push_addr  (cpuregs_wrdata),
 		.pop_valid  (cfi_pop),
 		.pop_addr   (cfi_target),
-		.cfi_enable (cfi_enable),
+		.cfi_enable (cfi_on),
 		.fault      (cfi_ss_fault),
 		.fault_cause(),
 		.count      ()
@@ -2233,7 +2246,7 @@ module picorv32_cfi #(
 	cfi_landing_pad cfi_lp (
 		.clk          (clk),
 		.resetn       (resetn),
-		.cfi_enable   (cfi_enable),
+		.cfi_enable   (cfi_on),
 		.indirect_jump(cfi_lp_jump),
 		.fetch_valid  (cfi_lp_fetch),
 		.fetch_insn   (mem_rdata_latched),
@@ -2248,10 +2261,11 @@ module picorv32_cfi #(
 
 	// Sticky two-rail lock: once a fault is seen, keep requesting the trap
 	// on every cycle until reset (see rtl/cfi_fault_lock.v).
+	// A corrupted enable code also sets the lock (fail safe).
 	cfi_fault_lock cfi_lock (
 		.clk     (clk),
 		.resetn  (resetn),
-		.fault_in(cfi_fault),
+		.fault_in(cfi_fault | cfi_en_bad),
 		.locked  (cfi_locked)
 	);
 

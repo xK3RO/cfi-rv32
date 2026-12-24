@@ -59,6 +59,7 @@ module tb_attack;
             end else if (mem_addr == 32'h2000_0000 && mem_wstrb != 0) begin
                 $display("\nDONE: CFI=%0d, faults=%0d, cycles=%0d", cfi_en, faults, cycles);
                 if (cfi_en && glitch == 2 && evil) $display("BYPASS (expected for GLITCH=2): without the lock, one missed trap let the attack through");
+                else if (cfi_en && glitch == 4 && evil) $display("BYPASS (expected for GLITCH=4): with a one-bit enable, one flipped bit turned CFI off");
                 else if (cfi_en) $display("FAIL: CFI on but the program finished (no trap)");
                 else if (evil) $display("PASS (expected for CFI=0): attack reached evil");
                 else           $display("FAIL: CFI off but evil never ran");
@@ -79,6 +80,26 @@ module tb_attack;
         if (!$value$plusargs("GLITCH=%d", glitch)) glitch = 0;
         if (glitch == 2) force cpu.cfi_locked = 1'b0;
     end
+    // Simulated glitch on the CFI enable (+GLITCH=3 or 4, CFI=1 only), at
+    // the moment the trigger goes high (just before the attacked jump):
+    //   3 = flip one bit of the stored 8-bit enable code (+BIT=0..7, default 0).
+    //       The code is then neither ON nor OFF, so CFI stays on and the
+    //       lock sends the core to trap right away (fail safe).
+    //   4 = force the decoded enable wire to 0 (what one flipped bit did when
+    //       the enable was a single flip-flop), so the attack is expected to
+    //       get through. This wire is still a single point in the new design.
+    integer flip_bit = 0;
+    initial if (!$value$plusargs("BIT=%d", flip_bit)) flip_bit = 0;
+    always @(negedge clk) if (glitched == 0 && trig_rise >= 0 && (glitch == 3 || glitch == 4)) begin
+        glitched = 2;
+        if (glitch == 3) begin
+            cpu.cfi_en.code[flip_bit] = ~cpu.cfi_en.code[flip_bit];
+            $display("GLITCH: enable code bit %0d flipped at cycle %0d, code is now %b", flip_bit, cycles, cpu.cfi_en.code);
+        end else begin
+            force cpu.cfi_on = 1'b0;
+            $display("GLITCH: decoded enable forced to 0 at cycle %0d", cycles);
+        end
+    end
     always @(negedge clk) begin
         if (glitched == 1) begin release cpu.cfi_trap_req; glitched = 2; end
         if (glitch > 0 && glitched == 0 && cfi_fault) begin
@@ -91,6 +112,8 @@ module tb_attack;
     always @(posedge clk) if (resetn && trap) begin
         if (cfi_en && faults > 0 && !evil)
             $display("\nPASS: CFI caught the attack (fault at cycle %0d, +%0d after trig; trap at cycle %0d)", fault_cycle, fault_cycle - trig_rise, cycles);
+        else if (cfi_en && glitch == 3 && !evil && cpu.cfi_on === 1'b1)
+            $display("\nPASS (expected for GLITCH=3): corrupted enable code, CFI stayed on and the core trapped at cycle %0d (+%0d after trig), before the attack", cycles, cycles - trig_rise);
         else
             $display("\nFAIL: unexpected trap at cycle %0d (CFI=%0d, faults=%0d)", cycles, cfi_en, faults);
         $finish;

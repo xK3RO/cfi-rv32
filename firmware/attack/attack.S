@@ -25,6 +25,8 @@ bad:
     li   t3, 1
     sw   t3, 0(t2)           # trigger high: the glitch window starts here
     ret                      # shadow stack should catch this
+    j    finish              # if a glitch skips the ret, end here instead of
+    j    finish              # falling into evil (that would not be a CFI bypass)
 evil:
     sw   zero, 0(t2)         # trigger low
     li   t1, 'X'

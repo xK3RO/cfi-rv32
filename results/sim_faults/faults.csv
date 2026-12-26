@@ -3158,6 +3158,448 @@ standard,attack,core,alu_out_q,flip,31,0,9,caught
 standard,attack,core,alu_out_q,flip,31,0,10,caught
 standard,attack,core,alu_out_q,flip,31,0,11,caught
 standard,attack,core,alu_out_q,flip,31,0,12,caught
+standard,attack,fetch,decoder_trigger,flip,0,0,0,caught
+standard,attack,fetch,decoder_trigger,flip,0,0,1,caught
+standard,attack,fetch,decoder_trigger,flip,0,0,2,caught
+standard,attack,fetch,decoder_trigger,flip,0,0,3,caught
+standard,attack,fetch,decoder_trigger,flip,0,0,4,caught
+standard,attack,fetch,decoder_trigger,flip,0,0,5,caught
+standard,attack,fetch,decoder_trigger,flip,0,0,6,caught
+standard,attack,fetch,decoder_trigger,flip,0,0,7,caught
+standard,attack,fetch,decoder_trigger,flip,0,0,8,caught
+standard,attack,fetch,decoder_trigger,flip,0,0,9,caught
+standard,attack,fetch,decoder_trigger,flip,0,0,10,caught
+standard,attack,fetch,decoder_trigger,flip,0,0,11,caught
+standard,attack,fetch,decoder_trigger,flip,0,0,12,caught
+standard,attack,fetch,instr_auipc,flip,0,0,0,caught
+standard,attack,fetch,instr_auipc,flip,0,0,1,caught
+standard,attack,fetch,instr_auipc,flip,0,0,2,caught
+standard,attack,fetch,instr_auipc,flip,0,0,3,caught
+standard,attack,fetch,instr_auipc,flip,0,0,4,caught
+standard,attack,fetch,instr_auipc,flip,0,0,5,caught
+standard,attack,fetch,instr_auipc,flip,0,0,6,caught
+standard,attack,fetch,instr_auipc,flip,0,0,7,caught
+standard,attack,fetch,instr_auipc,flip,0,0,8,caught
+standard,attack,fetch,instr_auipc,flip,0,0,9,caught
+standard,attack,fetch,instr_auipc,flip,0,0,10,caught
+standard,attack,fetch,instr_auipc,flip,0,0,11,caught
+standard,attack,fetch,instr_auipc,flip,0,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,0,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,0,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,0,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,0,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,0,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,0,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,0,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,0,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,0,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,0,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,0,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,0,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,0,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,1,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,1,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,1,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,1,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,1,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,1,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,1,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,1,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,1,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,1,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,1,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,1,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,1,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,2,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,2,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,2,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,2,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,2,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,2,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,2,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,2,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,2,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,2,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,2,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,2,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,2,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,3,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,3,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,3,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,3,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,3,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,3,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,3,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,3,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,3,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,3,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,3,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,3,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,3,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,4,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,4,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,4,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,4,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,4,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,4,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,4,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,4,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,4,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,4,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,4,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,4,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,4,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,5,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,5,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,5,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,5,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,5,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,5,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,5,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,5,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,5,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,5,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,5,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,5,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,5,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,6,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,6,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,6,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,6,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,6,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,6,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,6,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,6,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,6,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,6,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,6,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,6,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,6,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,7,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,7,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,7,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,7,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,7,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,7,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,7,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,7,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,7,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,7,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,7,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,7,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,7,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,8,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,8,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,8,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,8,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,8,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,8,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,8,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,8,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,8,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,8,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,8,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,8,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,8,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,9,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,9,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,9,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,9,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,9,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,9,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,9,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,9,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,9,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,9,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,9,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,9,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,9,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,10,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,10,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,10,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,10,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,10,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,10,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,10,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,10,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,10,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,10,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,10,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,10,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,10,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,11,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,11,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,11,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,11,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,11,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,11,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,11,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,11,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,11,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,11,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,11,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,11,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,11,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,12,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,12,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,12,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,12,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,12,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,12,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,12,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,12,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,12,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,12,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,12,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,12,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,12,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,13,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,13,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,13,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,13,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,13,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,13,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,13,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,13,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,13,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,13,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,13,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,13,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,13,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,14,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,14,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,14,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,14,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,14,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,14,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,14,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,14,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,14,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,14,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,14,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,14,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,14,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,15,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,15,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,15,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,15,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,15,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,15,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,15,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,15,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,15,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,15,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,15,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,15,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,15,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,16,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,16,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,16,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,16,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,16,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,16,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,16,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,16,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,16,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,16,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,16,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,16,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,16,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,17,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,17,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,17,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,17,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,17,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,17,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,17,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,17,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,17,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,17,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,17,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,17,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,17,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,18,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,18,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,18,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,18,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,18,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,18,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,18,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,18,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,18,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,18,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,18,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,18,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,18,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,19,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,19,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,19,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,19,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,19,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,19,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,19,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,19,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,19,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,19,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,19,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,19,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,19,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,20,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,20,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,20,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,20,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,20,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,20,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,20,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,20,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,20,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,20,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,20,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,20,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,20,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,21,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,21,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,21,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,21,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,21,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,21,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,21,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,21,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,21,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,21,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,21,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,21,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,21,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,22,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,22,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,22,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,22,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,22,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,22,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,22,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,22,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,22,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,22,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,22,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,22,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,22,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,23,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,23,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,23,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,23,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,23,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,23,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,23,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,23,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,23,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,23,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,23,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,23,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,23,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,24,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,24,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,24,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,24,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,24,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,24,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,24,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,24,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,24,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,24,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,24,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,24,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,24,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,25,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,25,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,25,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,25,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,25,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,25,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,25,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,25,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,25,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,25,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,25,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,25,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,25,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,26,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,26,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,26,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,26,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,26,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,26,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,26,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,26,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,26,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,26,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,26,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,26,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,26,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,27,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,27,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,27,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,27,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,27,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,27,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,27,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,27,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,27,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,27,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,27,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,27,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,27,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,28,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,28,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,28,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,28,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,28,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,28,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,28,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,28,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,28,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,28,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,28,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,28,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,28,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,29,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,29,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,29,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,29,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,29,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,29,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,29,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,29,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,29,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,29,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,29,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,29,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,29,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,30,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,30,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,30,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,30,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,30,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,30,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,30,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,30,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,30,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,30,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,30,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,30,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,30,0,12,caught
+standard,attack,fetch,mem_rdata_q,flip,31,0,0,caught
+standard,attack,fetch,mem_rdata_q,flip,31,0,1,caught
+standard,attack,fetch,mem_rdata_q,flip,31,0,2,caught
+standard,attack,fetch,mem_rdata_q,flip,31,0,3,caught
+standard,attack,fetch,mem_rdata_q,flip,31,0,4,caught
+standard,attack,fetch,mem_rdata_q,flip,31,0,5,caught
+standard,attack,fetch,mem_rdata_q,flip,31,0,6,caught
+standard,attack,fetch,mem_rdata_q,flip,31,0,7,caught
+standard,attack,fetch,mem_rdata_q,flip,31,0,8,caught
+standard,attack,fetch,mem_rdata_q,flip,31,0,9,caught
+standard,attack,fetch,mem_rdata_q,flip,31,0,10,caught
+standard,attack,fetch,mem_rdata_q,flip,31,0,11,caught
+standard,attack,fetch,mem_rdata_q,flip,31,0,12,caught
 standard,attack,switch,stored enable,flip,0,0,0,bypass
 standard,attack,switch,stored enable,flip,0,0,1,bypass
 standard,attack,switch,stored enable,flip,0,0,2,bypass
@@ -6798,6 +7240,448 @@ standard,fptr,core,alu_out_q,flip,31,0,9,caught
 standard,fptr,core,alu_out_q,flip,31,0,10,caught
 standard,fptr,core,alu_out_q,flip,31,0,11,caught
 standard,fptr,core,alu_out_q,flip,31,0,12,caught
+standard,fptr,fetch,decoder_trigger,flip,0,0,0,caught
+standard,fptr,fetch,decoder_trigger,flip,0,0,1,caught
+standard,fptr,fetch,decoder_trigger,flip,0,0,2,caught
+standard,fptr,fetch,decoder_trigger,flip,0,0,3,caught
+standard,fptr,fetch,decoder_trigger,flip,0,0,4,caught
+standard,fptr,fetch,decoder_trigger,flip,0,0,5,caught
+standard,fptr,fetch,decoder_trigger,flip,0,0,6,caught
+standard,fptr,fetch,decoder_trigger,flip,0,0,7,caught
+standard,fptr,fetch,decoder_trigger,flip,0,0,8,caught
+standard,fptr,fetch,decoder_trigger,flip,0,0,9,caught
+standard,fptr,fetch,decoder_trigger,flip,0,0,10,caught
+standard,fptr,fetch,decoder_trigger,flip,0,0,11,caught
+standard,fptr,fetch,decoder_trigger,flip,0,0,12,caught
+standard,fptr,fetch,instr_auipc,flip,0,0,0,caught
+standard,fptr,fetch,instr_auipc,flip,0,0,1,caught
+standard,fptr,fetch,instr_auipc,flip,0,0,2,caught
+standard,fptr,fetch,instr_auipc,flip,0,0,3,caught
+standard,fptr,fetch,instr_auipc,flip,0,0,4,caught
+standard,fptr,fetch,instr_auipc,flip,0,0,5,caught
+standard,fptr,fetch,instr_auipc,flip,0,0,6,caught
+standard,fptr,fetch,instr_auipc,flip,0,0,7,caught
+standard,fptr,fetch,instr_auipc,flip,0,0,8,caught
+standard,fptr,fetch,instr_auipc,flip,0,0,9,caught
+standard,fptr,fetch,instr_auipc,flip,0,0,10,caught
+standard,fptr,fetch,instr_auipc,flip,0,0,11,caught
+standard,fptr,fetch,instr_auipc,flip,0,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,0,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,0,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,0,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,0,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,0,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,0,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,0,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,0,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,0,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,0,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,0,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,0,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,0,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,1,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,1,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,1,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,1,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,1,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,1,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,1,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,1,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,1,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,1,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,1,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,1,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,1,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,2,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,2,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,2,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,2,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,2,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,2,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,2,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,2,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,2,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,2,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,2,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,2,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,2,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,3,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,3,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,3,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,3,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,3,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,3,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,3,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,3,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,3,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,3,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,3,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,3,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,3,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,4,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,4,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,4,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,4,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,4,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,4,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,4,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,4,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,4,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,4,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,4,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,4,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,4,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,5,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,5,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,5,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,5,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,5,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,5,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,5,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,5,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,5,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,5,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,5,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,5,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,5,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,6,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,6,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,6,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,6,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,6,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,6,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,6,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,6,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,6,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,6,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,6,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,6,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,6,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,7,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,7,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,7,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,7,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,7,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,7,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,7,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,7,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,7,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,7,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,7,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,7,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,7,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,8,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,8,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,8,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,8,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,8,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,8,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,8,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,8,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,8,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,8,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,8,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,8,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,8,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,9,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,9,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,9,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,9,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,9,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,9,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,9,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,9,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,9,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,9,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,9,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,9,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,9,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,10,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,10,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,10,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,10,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,10,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,10,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,10,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,10,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,10,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,10,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,10,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,10,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,10,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,11,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,11,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,11,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,11,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,11,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,11,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,11,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,11,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,11,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,11,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,11,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,11,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,11,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,12,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,12,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,12,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,12,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,12,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,12,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,12,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,12,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,12,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,12,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,12,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,12,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,12,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,13,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,13,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,13,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,13,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,13,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,13,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,13,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,13,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,13,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,13,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,13,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,13,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,13,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,14,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,14,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,14,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,14,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,14,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,14,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,14,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,14,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,14,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,14,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,14,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,14,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,14,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,15,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,15,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,15,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,15,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,15,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,15,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,15,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,15,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,15,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,15,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,15,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,15,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,15,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,16,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,16,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,16,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,16,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,16,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,16,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,16,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,16,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,16,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,16,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,16,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,16,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,16,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,17,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,17,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,17,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,17,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,17,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,17,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,17,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,17,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,17,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,17,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,17,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,17,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,17,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,18,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,18,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,18,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,18,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,18,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,18,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,18,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,18,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,18,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,18,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,18,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,18,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,18,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,19,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,19,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,19,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,19,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,19,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,19,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,19,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,19,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,19,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,19,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,19,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,19,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,19,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,20,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,20,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,20,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,20,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,20,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,20,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,20,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,20,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,20,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,20,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,20,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,20,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,20,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,21,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,21,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,21,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,21,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,21,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,21,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,21,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,21,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,21,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,21,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,21,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,21,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,21,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,22,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,22,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,22,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,22,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,22,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,22,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,22,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,22,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,22,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,22,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,22,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,22,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,22,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,23,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,23,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,23,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,23,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,23,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,23,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,23,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,23,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,23,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,23,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,23,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,23,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,23,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,24,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,24,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,24,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,24,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,24,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,24,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,24,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,24,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,24,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,24,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,24,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,24,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,24,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,25,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,25,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,25,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,25,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,25,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,25,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,25,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,25,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,25,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,25,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,25,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,25,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,25,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,26,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,26,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,26,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,26,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,26,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,26,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,26,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,26,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,26,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,26,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,26,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,26,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,26,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,27,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,27,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,27,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,27,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,27,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,27,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,27,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,27,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,27,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,27,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,27,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,27,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,27,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,28,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,28,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,28,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,28,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,28,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,28,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,28,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,28,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,28,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,28,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,28,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,28,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,28,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,29,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,29,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,29,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,29,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,29,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,29,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,29,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,29,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,29,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,29,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,29,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,29,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,29,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,30,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,30,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,30,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,30,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,30,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,30,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,30,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,30,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,30,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,30,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,30,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,30,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,30,0,12,caught
+standard,fptr,fetch,mem_rdata_q,flip,31,0,0,caught
+standard,fptr,fetch,mem_rdata_q,flip,31,0,1,caught
+standard,fptr,fetch,mem_rdata_q,flip,31,0,2,caught
+standard,fptr,fetch,mem_rdata_q,flip,31,0,3,caught
+standard,fptr,fetch,mem_rdata_q,flip,31,0,4,caught
+standard,fptr,fetch,mem_rdata_q,flip,31,0,5,caught
+standard,fptr,fetch,mem_rdata_q,flip,31,0,6,caught
+standard,fptr,fetch,mem_rdata_q,flip,31,0,7,caught
+standard,fptr,fetch,mem_rdata_q,flip,31,0,8,caught
+standard,fptr,fetch,mem_rdata_q,flip,31,0,9,caught
+standard,fptr,fetch,mem_rdata_q,flip,31,0,10,caught
+standard,fptr,fetch,mem_rdata_q,flip,31,0,11,caught
+standard,fptr,fetch,mem_rdata_q,flip,31,0,12,caught
 standard,fptr,switch,stored enable,flip,0,0,0,bypass
 standard,fptr,switch,stored enable,flip,0,0,1,bypass
 standard,fptr,switch,stored enable,flip,0,0,2,bypass
@@ -8644,10 +9528,10 @@ hardened,attack,core,instr_jalr,flip,0,0,9,caught
 hardened,attack,core,instr_jalr,flip,0,0,10,caught
 hardened,attack,core,instr_jalr,flip,0,0,11,caught
 hardened,attack,core,instr_jalr,flip,0,0,12,caught
-hardened,attack,core,decoded_rd,flip,0,0,0,bypass
-hardened,attack,core,decoded_rd,flip,0,0,1,bypass
-hardened,attack,core,decoded_rd,flip,0,0,2,bypass
-hardened,attack,core,decoded_rd,flip,0,0,3,bypass
+hardened,attack,core,decoded_rd,flip,0,0,0,caught
+hardened,attack,core,decoded_rd,flip,0,0,1,caught
+hardened,attack,core,decoded_rd,flip,0,0,2,caught
+hardened,attack,core,decoded_rd,flip,0,0,3,caught
 hardened,attack,core,decoded_rd,flip,0,0,4,caught
 hardened,attack,core,decoded_rd,flip,0,0,5,caught
 hardened,attack,core,decoded_rd,flip,0,0,6,caught
@@ -8657,10 +9541,10 @@ hardened,attack,core,decoded_rd,flip,0,0,9,caught
 hardened,attack,core,decoded_rd,flip,0,0,10,caught
 hardened,attack,core,decoded_rd,flip,0,0,11,caught
 hardened,attack,core,decoded_rd,flip,0,0,12,caught
-hardened,attack,core,decoded_rd,flip,1,0,0,bypass
-hardened,attack,core,decoded_rd,flip,1,0,1,bypass
-hardened,attack,core,decoded_rd,flip,1,0,2,bypass
-hardened,attack,core,decoded_rd,flip,1,0,3,bypass
+hardened,attack,core,decoded_rd,flip,1,0,0,caught
+hardened,attack,core,decoded_rd,flip,1,0,1,caught
+hardened,attack,core,decoded_rd,flip,1,0,2,caught
+hardened,attack,core,decoded_rd,flip,1,0,3,caught
 hardened,attack,core,decoded_rd,flip,1,0,4,caught
 hardened,attack,core,decoded_rd,flip,1,0,5,caught
 hardened,attack,core,decoded_rd,flip,1,0,6,caught
@@ -8670,10 +9554,10 @@ hardened,attack,core,decoded_rd,flip,1,0,9,caught
 hardened,attack,core,decoded_rd,flip,1,0,10,caught
 hardened,attack,core,decoded_rd,flip,1,0,11,caught
 hardened,attack,core,decoded_rd,flip,1,0,12,caught
-hardened,attack,core,decoded_rd,flip,2,0,0,bypass
-hardened,attack,core,decoded_rd,flip,2,0,1,bypass
-hardened,attack,core,decoded_rd,flip,2,0,2,bypass
-hardened,attack,core,decoded_rd,flip,2,0,3,bypass
+hardened,attack,core,decoded_rd,flip,2,0,0,caught
+hardened,attack,core,decoded_rd,flip,2,0,1,caught
+hardened,attack,core,decoded_rd,flip,2,0,2,caught
+hardened,attack,core,decoded_rd,flip,2,0,3,caught
 hardened,attack,core,decoded_rd,flip,2,0,4,caught
 hardened,attack,core,decoded_rd,flip,2,0,5,caught
 hardened,attack,core,decoded_rd,flip,2,0,6,caught
@@ -8683,10 +9567,10 @@ hardened,attack,core,decoded_rd,flip,2,0,9,caught
 hardened,attack,core,decoded_rd,flip,2,0,10,caught
 hardened,attack,core,decoded_rd,flip,2,0,11,caught
 hardened,attack,core,decoded_rd,flip,2,0,12,caught
-hardened,attack,core,decoded_rd,flip,3,0,0,bypass
-hardened,attack,core,decoded_rd,flip,3,0,1,bypass
-hardened,attack,core,decoded_rd,flip,3,0,2,bypass
-hardened,attack,core,decoded_rd,flip,3,0,3,bypass
+hardened,attack,core,decoded_rd,flip,3,0,0,caught
+hardened,attack,core,decoded_rd,flip,3,0,1,caught
+hardened,attack,core,decoded_rd,flip,3,0,2,caught
+hardened,attack,core,decoded_rd,flip,3,0,3,caught
 hardened,attack,core,decoded_rd,flip,3,0,4,caught
 hardened,attack,core,decoded_rd,flip,3,0,5,caught
 hardened,attack,core,decoded_rd,flip,3,0,6,caught
@@ -8696,10 +9580,10 @@ hardened,attack,core,decoded_rd,flip,3,0,9,caught
 hardened,attack,core,decoded_rd,flip,3,0,10,caught
 hardened,attack,core,decoded_rd,flip,3,0,11,caught
 hardened,attack,core,decoded_rd,flip,3,0,12,caught
-hardened,attack,core,decoded_rd,flip,4,0,0,bypass
-hardened,attack,core,decoded_rd,flip,4,0,1,bypass
-hardened,attack,core,decoded_rd,flip,4,0,2,bypass
-hardened,attack,core,decoded_rd,flip,4,0,3,bypass
+hardened,attack,core,decoded_rd,flip,4,0,0,caught
+hardened,attack,core,decoded_rd,flip,4,0,1,caught
+hardened,attack,core,decoded_rd,flip,4,0,2,caught
+hardened,attack,core,decoded_rd,flip,4,0,3,caught
 hardened,attack,core,decoded_rd,flip,4,0,4,caught
 hardened,attack,core,decoded_rd,flip,4,0,5,caught
 hardened,attack,core,decoded_rd,flip,4,0,6,caught
@@ -10438,6 +11322,448 @@ hardened,attack,core,alu_out_q,flip,31,0,9,caught
 hardened,attack,core,alu_out_q,flip,31,0,10,caught
 hardened,attack,core,alu_out_q,flip,31,0,11,caught
 hardened,attack,core,alu_out_q,flip,31,0,12,caught
+hardened,attack,fetch,decoder_trigger,flip,0,0,0,caught
+hardened,attack,fetch,decoder_trigger,flip,0,0,1,caught
+hardened,attack,fetch,decoder_trigger,flip,0,0,2,caught
+hardened,attack,fetch,decoder_trigger,flip,0,0,3,caught
+hardened,attack,fetch,decoder_trigger,flip,0,0,4,caught
+hardened,attack,fetch,decoder_trigger,flip,0,0,5,caught
+hardened,attack,fetch,decoder_trigger,flip,0,0,6,caught
+hardened,attack,fetch,decoder_trigger,flip,0,0,7,caught
+hardened,attack,fetch,decoder_trigger,flip,0,0,8,caught
+hardened,attack,fetch,decoder_trigger,flip,0,0,9,caught
+hardened,attack,fetch,decoder_trigger,flip,0,0,10,caught
+hardened,attack,fetch,decoder_trigger,flip,0,0,11,caught
+hardened,attack,fetch,decoder_trigger,flip,0,0,12,caught
+hardened,attack,fetch,instr_auipc,flip,0,0,0,caught
+hardened,attack,fetch,instr_auipc,flip,0,0,1,caught
+hardened,attack,fetch,instr_auipc,flip,0,0,2,caught
+hardened,attack,fetch,instr_auipc,flip,0,0,3,caught
+hardened,attack,fetch,instr_auipc,flip,0,0,4,caught
+hardened,attack,fetch,instr_auipc,flip,0,0,5,caught
+hardened,attack,fetch,instr_auipc,flip,0,0,6,caught
+hardened,attack,fetch,instr_auipc,flip,0,0,7,caught
+hardened,attack,fetch,instr_auipc,flip,0,0,8,caught
+hardened,attack,fetch,instr_auipc,flip,0,0,9,caught
+hardened,attack,fetch,instr_auipc,flip,0,0,10,caught
+hardened,attack,fetch,instr_auipc,flip,0,0,11,caught
+hardened,attack,fetch,instr_auipc,flip,0,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,0,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,0,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,0,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,0,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,0,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,0,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,0,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,0,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,0,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,0,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,0,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,0,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,0,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,1,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,1,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,1,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,1,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,1,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,1,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,1,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,1,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,1,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,1,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,1,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,1,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,1,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,2,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,2,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,2,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,2,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,2,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,2,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,2,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,2,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,2,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,2,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,2,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,2,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,2,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,3,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,3,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,3,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,3,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,3,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,3,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,3,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,3,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,3,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,3,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,3,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,3,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,3,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,4,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,4,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,4,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,4,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,4,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,4,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,4,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,4,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,4,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,4,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,4,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,4,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,4,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,5,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,5,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,5,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,5,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,5,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,5,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,5,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,5,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,5,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,5,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,5,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,5,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,5,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,6,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,6,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,6,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,6,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,6,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,6,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,6,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,6,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,6,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,6,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,6,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,6,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,6,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,7,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,7,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,7,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,7,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,7,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,7,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,7,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,7,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,7,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,7,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,7,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,7,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,7,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,8,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,8,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,8,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,8,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,8,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,8,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,8,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,8,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,8,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,8,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,8,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,8,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,8,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,9,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,9,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,9,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,9,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,9,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,9,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,9,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,9,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,9,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,9,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,9,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,9,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,9,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,10,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,10,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,10,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,10,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,10,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,10,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,10,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,10,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,10,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,10,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,10,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,10,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,10,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,11,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,11,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,11,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,11,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,11,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,11,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,11,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,11,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,11,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,11,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,11,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,11,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,11,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,12,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,12,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,12,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,12,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,12,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,12,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,12,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,12,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,12,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,12,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,12,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,12,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,12,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,13,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,13,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,13,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,13,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,13,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,13,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,13,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,13,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,13,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,13,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,13,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,13,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,13,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,14,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,14,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,14,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,14,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,14,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,14,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,14,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,14,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,14,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,14,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,14,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,14,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,14,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,15,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,15,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,15,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,15,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,15,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,15,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,15,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,15,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,15,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,15,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,15,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,15,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,15,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,16,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,16,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,16,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,16,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,16,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,16,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,16,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,16,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,16,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,16,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,16,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,16,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,16,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,17,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,17,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,17,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,17,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,17,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,17,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,17,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,17,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,17,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,17,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,17,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,17,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,17,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,18,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,18,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,18,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,18,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,18,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,18,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,18,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,18,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,18,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,18,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,18,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,18,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,18,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,19,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,19,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,19,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,19,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,19,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,19,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,19,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,19,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,19,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,19,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,19,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,19,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,19,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,20,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,20,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,20,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,20,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,20,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,20,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,20,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,20,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,20,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,20,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,20,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,20,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,20,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,21,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,21,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,21,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,21,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,21,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,21,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,21,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,21,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,21,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,21,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,21,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,21,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,21,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,22,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,22,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,22,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,22,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,22,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,22,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,22,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,22,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,22,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,22,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,22,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,22,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,22,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,23,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,23,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,23,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,23,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,23,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,23,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,23,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,23,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,23,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,23,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,23,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,23,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,23,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,24,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,24,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,24,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,24,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,24,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,24,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,24,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,24,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,24,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,24,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,24,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,24,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,24,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,25,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,25,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,25,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,25,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,25,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,25,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,25,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,25,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,25,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,25,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,25,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,25,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,25,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,26,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,26,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,26,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,26,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,26,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,26,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,26,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,26,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,26,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,26,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,26,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,26,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,26,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,27,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,27,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,27,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,27,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,27,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,27,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,27,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,27,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,27,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,27,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,27,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,27,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,27,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,28,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,28,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,28,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,28,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,28,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,28,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,28,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,28,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,28,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,28,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,28,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,28,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,28,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,29,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,29,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,29,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,29,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,29,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,29,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,29,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,29,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,29,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,29,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,29,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,29,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,29,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,30,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,30,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,30,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,30,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,30,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,30,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,30,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,30,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,30,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,30,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,30,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,30,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,30,0,12,caught
+hardened,attack,fetch,mem_rdata_q,flip,31,0,0,caught
+hardened,attack,fetch,mem_rdata_q,flip,31,0,1,caught
+hardened,attack,fetch,mem_rdata_q,flip,31,0,2,caught
+hardened,attack,fetch,mem_rdata_q,flip,31,0,3,caught
+hardened,attack,fetch,mem_rdata_q,flip,31,0,4,caught
+hardened,attack,fetch,mem_rdata_q,flip,31,0,5,caught
+hardened,attack,fetch,mem_rdata_q,flip,31,0,6,caught
+hardened,attack,fetch,mem_rdata_q,flip,31,0,7,caught
+hardened,attack,fetch,mem_rdata_q,flip,31,0,8,caught
+hardened,attack,fetch,mem_rdata_q,flip,31,0,9,caught
+hardened,attack,fetch,mem_rdata_q,flip,31,0,10,caught
+hardened,attack,fetch,mem_rdata_q,flip,31,0,11,caught
+hardened,attack,fetch,mem_rdata_q,flip,31,0,12,caught
 hardened,attack,switch,stored enable A,flip,0,0,0,caught
 hardened,attack,switch,stored enable A,flip,0,0,1,caught
 hardened,attack,switch,stored enable A,flip,0,0,2,caught
@@ -11166,6 +12492,318 @@ hardened,attack,added,second check: check_now,flip,0,0,9,caught
 hardened,attack,added,second check: check_now,flip,0,0,10,caught
 hardened,attack,added,second check: check_now,flip,0,0,11,caught
 hardened,attack,added,second check: check_now,flip,0,0,12,caught
+hardened,attack,added,second decode: is_ret,flip,0,0,0,caught
+hardened,attack,added,second decode: is_ret,flip,0,0,1,caught
+hardened,attack,added,second decode: is_ret,flip,0,0,2,caught
+hardened,attack,added,second decode: is_ret,flip,0,0,3,caught
+hardened,attack,added,second decode: is_ret,flip,0,0,4,caught
+hardened,attack,added,second decode: is_ret,flip,0,0,5,caught
+hardened,attack,added,second decode: is_ret,flip,0,0,6,caught
+hardened,attack,added,second decode: is_ret,flip,0,0,7,caught
+hardened,attack,added,second decode: is_ret,flip,0,0,8,caught
+hardened,attack,added,second decode: is_ret,flip,0,0,9,caught
+hardened,attack,added,second decode: is_ret,flip,0,0,10,caught
+hardened,attack,added,second decode: is_ret,flip,0,0,11,caught
+hardened,attack,added,second decode: is_ret,flip,0,0,12,caught
+hardened,attack,added,second decode: is_indirect,flip,0,0,0,caught
+hardened,attack,added,second decode: is_indirect,flip,0,0,1,caught
+hardened,attack,added,second decode: is_indirect,flip,0,0,2,caught
+hardened,attack,added,second decode: is_indirect,flip,0,0,3,caught
+hardened,attack,added,second decode: is_indirect,flip,0,0,4,caught
+hardened,attack,added,second decode: is_indirect,flip,0,0,5,caught
+hardened,attack,added,second decode: is_indirect,flip,0,0,6,caught
+hardened,attack,added,second decode: is_indirect,flip,0,0,7,caught
+hardened,attack,added,second decode: is_indirect,flip,0,0,8,caught
+hardened,attack,added,second decode: is_indirect,flip,0,0,9,caught
+hardened,attack,added,second decode: is_indirect,flip,0,0,10,caught
+hardened,attack,added,second decode: is_indirect,flip,0,0,11,caught
+hardened,attack,added,second decode: is_indirect,flip,0,0,12,caught
+hardened,attack,added,second landing check: armed_n,flip,0,0,0,caught
+hardened,attack,added,second landing check: armed_n,flip,0,0,1,caught
+hardened,attack,added,second landing check: armed_n,flip,0,0,2,caught
+hardened,attack,added,second landing check: armed_n,flip,0,0,3,caught
+hardened,attack,added,second landing check: armed_n,flip,0,0,4,caught
+hardened,attack,added,second landing check: armed_n,flip,0,0,5,caught
+hardened,attack,added,second landing check: armed_n,flip,0,0,6,caught
+hardened,attack,added,second landing check: armed_n,flip,0,0,7,caught
+hardened,attack,added,second landing check: armed_n,flip,0,0,8,caught
+hardened,attack,added,second landing check: armed_n,flip,0,0,9,caught
+hardened,attack,added,second landing check: armed_n,flip,0,0,10,caught
+hardened,attack,added,second landing check: armed_n,flip,0,0,11,caught
+hardened,attack,added,second landing check: armed_n,flip,0,0,12,caught
+hardened,attack,added,second landing check: fault,flip,0,0,0,caught
+hardened,attack,added,second landing check: fault,flip,0,0,1,caught
+hardened,attack,added,second landing check: fault,flip,0,0,2,caught
+hardened,attack,added,second landing check: fault,flip,0,0,3,caught
+hardened,attack,added,second landing check: fault,flip,0,0,4,caught
+hardened,attack,added,second landing check: fault,flip,0,0,5,caught
+hardened,attack,added,second landing check: fault,flip,0,0,6,caught
+hardened,attack,added,second landing check: fault,flip,0,0,7,caught
+hardened,attack,added,second landing check: fault,flip,0,0,8,caught
+hardened,attack,added,second landing check: fault,flip,0,0,9,caught
+hardened,attack,added,second landing check: fault,flip,0,0,10,caught
+hardened,attack,added,second landing check: fault,flip,0,0,11,caught
+hardened,attack,added,second landing check: fault,flip,0,0,12,caught
+hardened,attack,added,second landing check: label_inv,flip,0,0,0,caught
+hardened,attack,added,second landing check: label_inv,flip,0,0,1,caught
+hardened,attack,added,second landing check: label_inv,flip,0,0,2,caught
+hardened,attack,added,second landing check: label_inv,flip,0,0,3,caught
+hardened,attack,added,second landing check: label_inv,flip,0,0,4,caught
+hardened,attack,added,second landing check: label_inv,flip,0,0,5,caught
+hardened,attack,added,second landing check: label_inv,flip,0,0,6,caught
+hardened,attack,added,second landing check: label_inv,flip,0,0,7,caught
+hardened,attack,added,second landing check: label_inv,flip,0,0,8,caught
+hardened,attack,added,second landing check: label_inv,flip,0,0,9,caught
+hardened,attack,added,second landing check: label_inv,flip,0,0,10,caught
+hardened,attack,added,second landing check: label_inv,flip,0,0,11,caught
+hardened,attack,added,second landing check: label_inv,flip,0,0,12,caught
+hardened,attack,added,second landing check: label_inv,flip,1,0,0,caught
+hardened,attack,added,second landing check: label_inv,flip,1,0,1,caught
+hardened,attack,added,second landing check: label_inv,flip,1,0,2,caught
+hardened,attack,added,second landing check: label_inv,flip,1,0,3,caught
+hardened,attack,added,second landing check: label_inv,flip,1,0,4,caught
+hardened,attack,added,second landing check: label_inv,flip,1,0,5,caught
+hardened,attack,added,second landing check: label_inv,flip,1,0,6,caught
+hardened,attack,added,second landing check: label_inv,flip,1,0,7,caught
+hardened,attack,added,second landing check: label_inv,flip,1,0,8,caught
+hardened,attack,added,second landing check: label_inv,flip,1,0,9,caught
+hardened,attack,added,second landing check: label_inv,flip,1,0,10,caught
+hardened,attack,added,second landing check: label_inv,flip,1,0,11,caught
+hardened,attack,added,second landing check: label_inv,flip,1,0,12,caught
+hardened,attack,added,second landing check: label_inv,flip,2,0,0,caught
+hardened,attack,added,second landing check: label_inv,flip,2,0,1,caught
+hardened,attack,added,second landing check: label_inv,flip,2,0,2,caught
+hardened,attack,added,second landing check: label_inv,flip,2,0,3,caught
+hardened,attack,added,second landing check: label_inv,flip,2,0,4,caught
+hardened,attack,added,second landing check: label_inv,flip,2,0,5,caught
+hardened,attack,added,second landing check: label_inv,flip,2,0,6,caught
+hardened,attack,added,second landing check: label_inv,flip,2,0,7,caught
+hardened,attack,added,second landing check: label_inv,flip,2,0,8,caught
+hardened,attack,added,second landing check: label_inv,flip,2,0,9,caught
+hardened,attack,added,second landing check: label_inv,flip,2,0,10,caught
+hardened,attack,added,second landing check: label_inv,flip,2,0,11,caught
+hardened,attack,added,second landing check: label_inv,flip,2,0,12,caught
+hardened,attack,added,second landing check: label_inv,flip,3,0,0,caught
+hardened,attack,added,second landing check: label_inv,flip,3,0,1,caught
+hardened,attack,added,second landing check: label_inv,flip,3,0,2,caught
+hardened,attack,added,second landing check: label_inv,flip,3,0,3,caught
+hardened,attack,added,second landing check: label_inv,flip,3,0,4,caught
+hardened,attack,added,second landing check: label_inv,flip,3,0,5,caught
+hardened,attack,added,second landing check: label_inv,flip,3,0,6,caught
+hardened,attack,added,second landing check: label_inv,flip,3,0,7,caught
+hardened,attack,added,second landing check: label_inv,flip,3,0,8,caught
+hardened,attack,added,second landing check: label_inv,flip,3,0,9,caught
+hardened,attack,added,second landing check: label_inv,flip,3,0,10,caught
+hardened,attack,added,second landing check: label_inv,flip,3,0,11,caught
+hardened,attack,added,second landing check: label_inv,flip,3,0,12,caught
+hardened,attack,added,second landing check: label_inv,flip,4,0,0,caught
+hardened,attack,added,second landing check: label_inv,flip,4,0,1,caught
+hardened,attack,added,second landing check: label_inv,flip,4,0,2,caught
+hardened,attack,added,second landing check: label_inv,flip,4,0,3,caught
+hardened,attack,added,second landing check: label_inv,flip,4,0,4,caught
+hardened,attack,added,second landing check: label_inv,flip,4,0,5,caught
+hardened,attack,added,second landing check: label_inv,flip,4,0,6,caught
+hardened,attack,added,second landing check: label_inv,flip,4,0,7,caught
+hardened,attack,added,second landing check: label_inv,flip,4,0,8,caught
+hardened,attack,added,second landing check: label_inv,flip,4,0,9,caught
+hardened,attack,added,second landing check: label_inv,flip,4,0,10,caught
+hardened,attack,added,second landing check: label_inv,flip,4,0,11,caught
+hardened,attack,added,second landing check: label_inv,flip,4,0,12,caught
+hardened,attack,added,second landing check: label_inv,flip,5,0,0,caught
+hardened,attack,added,second landing check: label_inv,flip,5,0,1,caught
+hardened,attack,added,second landing check: label_inv,flip,5,0,2,caught
+hardened,attack,added,second landing check: label_inv,flip,5,0,3,caught
+hardened,attack,added,second landing check: label_inv,flip,5,0,4,caught
+hardened,attack,added,second landing check: label_inv,flip,5,0,5,caught
+hardened,attack,added,second landing check: label_inv,flip,5,0,6,caught
+hardened,attack,added,second landing check: label_inv,flip,5,0,7,caught
+hardened,attack,added,second landing check: label_inv,flip,5,0,8,caught
+hardened,attack,added,second landing check: label_inv,flip,5,0,9,caught
+hardened,attack,added,second landing check: label_inv,flip,5,0,10,caught
+hardened,attack,added,second landing check: label_inv,flip,5,0,11,caught
+hardened,attack,added,second landing check: label_inv,flip,5,0,12,caught
+hardened,attack,added,second landing check: label_inv,flip,6,0,0,caught
+hardened,attack,added,second landing check: label_inv,flip,6,0,1,caught
+hardened,attack,added,second landing check: label_inv,flip,6,0,2,caught
+hardened,attack,added,second landing check: label_inv,flip,6,0,3,caught
+hardened,attack,added,second landing check: label_inv,flip,6,0,4,caught
+hardened,attack,added,second landing check: label_inv,flip,6,0,5,caught
+hardened,attack,added,second landing check: label_inv,flip,6,0,6,caught
+hardened,attack,added,second landing check: label_inv,flip,6,0,7,caught
+hardened,attack,added,second landing check: label_inv,flip,6,0,8,caught
+hardened,attack,added,second landing check: label_inv,flip,6,0,9,caught
+hardened,attack,added,second landing check: label_inv,flip,6,0,10,caught
+hardened,attack,added,second landing check: label_inv,flip,6,0,11,caught
+hardened,attack,added,second landing check: label_inv,flip,6,0,12,caught
+hardened,attack,added,second landing check: label_inv,flip,7,0,0,caught
+hardened,attack,added,second landing check: label_inv,flip,7,0,1,caught
+hardened,attack,added,second landing check: label_inv,flip,7,0,2,caught
+hardened,attack,added,second landing check: label_inv,flip,7,0,3,caught
+hardened,attack,added,second landing check: label_inv,flip,7,0,4,caught
+hardened,attack,added,second landing check: label_inv,flip,7,0,5,caught
+hardened,attack,added,second landing check: label_inv,flip,7,0,6,caught
+hardened,attack,added,second landing check: label_inv,flip,7,0,7,caught
+hardened,attack,added,second landing check: label_inv,flip,7,0,8,caught
+hardened,attack,added,second landing check: label_inv,flip,7,0,9,caught
+hardened,attack,added,second landing check: label_inv,flip,7,0,10,caught
+hardened,attack,added,second landing check: label_inv,flip,7,0,11,caught
+hardened,attack,added,second landing check: label_inv,flip,7,0,12,caught
+hardened,attack,added,second landing check: label_inv,flip,8,0,0,caught
+hardened,attack,added,second landing check: label_inv,flip,8,0,1,caught
+hardened,attack,added,second landing check: label_inv,flip,8,0,2,caught
+hardened,attack,added,second landing check: label_inv,flip,8,0,3,caught
+hardened,attack,added,second landing check: label_inv,flip,8,0,4,caught
+hardened,attack,added,second landing check: label_inv,flip,8,0,5,caught
+hardened,attack,added,second landing check: label_inv,flip,8,0,6,caught
+hardened,attack,added,second landing check: label_inv,flip,8,0,7,caught
+hardened,attack,added,second landing check: label_inv,flip,8,0,8,caught
+hardened,attack,added,second landing check: label_inv,flip,8,0,9,caught
+hardened,attack,added,second landing check: label_inv,flip,8,0,10,caught
+hardened,attack,added,second landing check: label_inv,flip,8,0,11,caught
+hardened,attack,added,second landing check: label_inv,flip,8,0,12,caught
+hardened,attack,added,second landing check: label_inv,flip,9,0,0,caught
+hardened,attack,added,second landing check: label_inv,flip,9,0,1,caught
+hardened,attack,added,second landing check: label_inv,flip,9,0,2,caught
+hardened,attack,added,second landing check: label_inv,flip,9,0,3,caught
+hardened,attack,added,second landing check: label_inv,flip,9,0,4,caught
+hardened,attack,added,second landing check: label_inv,flip,9,0,5,caught
+hardened,attack,added,second landing check: label_inv,flip,9,0,6,caught
+hardened,attack,added,second landing check: label_inv,flip,9,0,7,caught
+hardened,attack,added,second landing check: label_inv,flip,9,0,8,caught
+hardened,attack,added,second landing check: label_inv,flip,9,0,9,caught
+hardened,attack,added,second landing check: label_inv,flip,9,0,10,caught
+hardened,attack,added,second landing check: label_inv,flip,9,0,11,caught
+hardened,attack,added,second landing check: label_inv,flip,9,0,12,caught
+hardened,attack,added,second landing check: label_inv,flip,10,0,0,caught
+hardened,attack,added,second landing check: label_inv,flip,10,0,1,caught
+hardened,attack,added,second landing check: label_inv,flip,10,0,2,caught
+hardened,attack,added,second landing check: label_inv,flip,10,0,3,caught
+hardened,attack,added,second landing check: label_inv,flip,10,0,4,caught
+hardened,attack,added,second landing check: label_inv,flip,10,0,5,caught
+hardened,attack,added,second landing check: label_inv,flip,10,0,6,caught
+hardened,attack,added,second landing check: label_inv,flip,10,0,7,caught
+hardened,attack,added,second landing check: label_inv,flip,10,0,8,caught
+hardened,attack,added,second landing check: label_inv,flip,10,0,9,caught
+hardened,attack,added,second landing check: label_inv,flip,10,0,10,caught
+hardened,attack,added,second landing check: label_inv,flip,10,0,11,caught
+hardened,attack,added,second landing check: label_inv,flip,10,0,12,caught
+hardened,attack,added,second landing check: label_inv,flip,11,0,0,caught
+hardened,attack,added,second landing check: label_inv,flip,11,0,1,caught
+hardened,attack,added,second landing check: label_inv,flip,11,0,2,caught
+hardened,attack,added,second landing check: label_inv,flip,11,0,3,caught
+hardened,attack,added,second landing check: label_inv,flip,11,0,4,caught
+hardened,attack,added,second landing check: label_inv,flip,11,0,5,caught
+hardened,attack,added,second landing check: label_inv,flip,11,0,6,caught
+hardened,attack,added,second landing check: label_inv,flip,11,0,7,caught
+hardened,attack,added,second landing check: label_inv,flip,11,0,8,caught
+hardened,attack,added,second landing check: label_inv,flip,11,0,9,caught
+hardened,attack,added,second landing check: label_inv,flip,11,0,10,caught
+hardened,attack,added,second landing check: label_inv,flip,11,0,11,caught
+hardened,attack,added,second landing check: label_inv,flip,11,0,12,caught
+hardened,attack,added,second landing check: label_inv,flip,12,0,0,caught
+hardened,attack,added,second landing check: label_inv,flip,12,0,1,caught
+hardened,attack,added,second landing check: label_inv,flip,12,0,2,caught
+hardened,attack,added,second landing check: label_inv,flip,12,0,3,caught
+hardened,attack,added,second landing check: label_inv,flip,12,0,4,caught
+hardened,attack,added,second landing check: label_inv,flip,12,0,5,caught
+hardened,attack,added,second landing check: label_inv,flip,12,0,6,caught
+hardened,attack,added,second landing check: label_inv,flip,12,0,7,caught
+hardened,attack,added,second landing check: label_inv,flip,12,0,8,caught
+hardened,attack,added,second landing check: label_inv,flip,12,0,9,caught
+hardened,attack,added,second landing check: label_inv,flip,12,0,10,caught
+hardened,attack,added,second landing check: label_inv,flip,12,0,11,caught
+hardened,attack,added,second landing check: label_inv,flip,12,0,12,caught
+hardened,attack,added,second landing check: label_inv,flip,13,0,0,caught
+hardened,attack,added,second landing check: label_inv,flip,13,0,1,caught
+hardened,attack,added,second landing check: label_inv,flip,13,0,2,caught
+hardened,attack,added,second landing check: label_inv,flip,13,0,3,caught
+hardened,attack,added,second landing check: label_inv,flip,13,0,4,caught
+hardened,attack,added,second landing check: label_inv,flip,13,0,5,caught
+hardened,attack,added,second landing check: label_inv,flip,13,0,6,caught
+hardened,attack,added,second landing check: label_inv,flip,13,0,7,caught
+hardened,attack,added,second landing check: label_inv,flip,13,0,8,caught
+hardened,attack,added,second landing check: label_inv,flip,13,0,9,caught
+hardened,attack,added,second landing check: label_inv,flip,13,0,10,caught
+hardened,attack,added,second landing check: label_inv,flip,13,0,11,caught
+hardened,attack,added,second landing check: label_inv,flip,13,0,12,caught
+hardened,attack,added,second landing check: label_inv,flip,14,0,0,caught
+hardened,attack,added,second landing check: label_inv,flip,14,0,1,caught
+hardened,attack,added,second landing check: label_inv,flip,14,0,2,caught
+hardened,attack,added,second landing check: label_inv,flip,14,0,3,caught
+hardened,attack,added,second landing check: label_inv,flip,14,0,4,caught
+hardened,attack,added,second landing check: label_inv,flip,14,0,5,caught
+hardened,attack,added,second landing check: label_inv,flip,14,0,6,caught
+hardened,attack,added,second landing check: label_inv,flip,14,0,7,caught
+hardened,attack,added,second landing check: label_inv,flip,14,0,8,caught
+hardened,attack,added,second landing check: label_inv,flip,14,0,9,caught
+hardened,attack,added,second landing check: label_inv,flip,14,0,10,caught
+hardened,attack,added,second landing check: label_inv,flip,14,0,11,caught
+hardened,attack,added,second landing check: label_inv,flip,14,0,12,caught
+hardened,attack,added,second landing check: label_inv,flip,15,0,0,caught
+hardened,attack,added,second landing check: label_inv,flip,15,0,1,caught
+hardened,attack,added,second landing check: label_inv,flip,15,0,2,caught
+hardened,attack,added,second landing check: label_inv,flip,15,0,3,caught
+hardened,attack,added,second landing check: label_inv,flip,15,0,4,caught
+hardened,attack,added,second landing check: label_inv,flip,15,0,5,caught
+hardened,attack,added,second landing check: label_inv,flip,15,0,6,caught
+hardened,attack,added,second landing check: label_inv,flip,15,0,7,caught
+hardened,attack,added,second landing check: label_inv,flip,15,0,8,caught
+hardened,attack,added,second landing check: label_inv,flip,15,0,9,caught
+hardened,attack,added,second landing check: label_inv,flip,15,0,10,caught
+hardened,attack,added,second landing check: label_inv,flip,15,0,11,caught
+hardened,attack,added,second landing check: label_inv,flip,15,0,12,caught
+hardened,attack,added,second landing check: label_inv,flip,16,0,0,caught
+hardened,attack,added,second landing check: label_inv,flip,16,0,1,caught
+hardened,attack,added,second landing check: label_inv,flip,16,0,2,caught
+hardened,attack,added,second landing check: label_inv,flip,16,0,3,caught
+hardened,attack,added,second landing check: label_inv,flip,16,0,4,caught
+hardened,attack,added,second landing check: label_inv,flip,16,0,5,caught
+hardened,attack,added,second landing check: label_inv,flip,16,0,6,caught
+hardened,attack,added,second landing check: label_inv,flip,16,0,7,caught
+hardened,attack,added,second landing check: label_inv,flip,16,0,8,caught
+hardened,attack,added,second landing check: label_inv,flip,16,0,9,caught
+hardened,attack,added,second landing check: label_inv,flip,16,0,10,caught
+hardened,attack,added,second landing check: label_inv,flip,16,0,11,caught
+hardened,attack,added,second landing check: label_inv,flip,16,0,12,caught
+hardened,attack,added,second landing check: label_inv,flip,17,0,0,caught
+hardened,attack,added,second landing check: label_inv,flip,17,0,1,caught
+hardened,attack,added,second landing check: label_inv,flip,17,0,2,caught
+hardened,attack,added,second landing check: label_inv,flip,17,0,3,caught
+hardened,attack,added,second landing check: label_inv,flip,17,0,4,caught
+hardened,attack,added,second landing check: label_inv,flip,17,0,5,caught
+hardened,attack,added,second landing check: label_inv,flip,17,0,6,caught
+hardened,attack,added,second landing check: label_inv,flip,17,0,7,caught
+hardened,attack,added,second landing check: label_inv,flip,17,0,8,caught
+hardened,attack,added,second landing check: label_inv,flip,17,0,9,caught
+hardened,attack,added,second landing check: label_inv,flip,17,0,10,caught
+hardened,attack,added,second landing check: label_inv,flip,17,0,11,caught
+hardened,attack,added,second landing check: label_inv,flip,17,0,12,caught
+hardened,attack,added,second landing check: label_inv,flip,18,0,0,caught
+hardened,attack,added,second landing check: label_inv,flip,18,0,1,caught
+hardened,attack,added,second landing check: label_inv,flip,18,0,2,caught
+hardened,attack,added,second landing check: label_inv,flip,18,0,3,caught
+hardened,attack,added,second landing check: label_inv,flip,18,0,4,caught
+hardened,attack,added,second landing check: label_inv,flip,18,0,5,caught
+hardened,attack,added,second landing check: label_inv,flip,18,0,6,caught
+hardened,attack,added,second landing check: label_inv,flip,18,0,7,caught
+hardened,attack,added,second landing check: label_inv,flip,18,0,8,caught
+hardened,attack,added,second landing check: label_inv,flip,18,0,9,caught
+hardened,attack,added,second landing check: label_inv,flip,18,0,10,caught
+hardened,attack,added,second landing check: label_inv,flip,18,0,11,caught
+hardened,attack,added,second landing check: label_inv,flip,18,0,12,caught
+hardened,attack,added,second landing check: label_inv,flip,19,0,0,caught
+hardened,attack,added,second landing check: label_inv,flip,19,0,1,caught
+hardened,attack,added,second landing check: label_inv,flip,19,0,2,caught
+hardened,attack,added,second landing check: label_inv,flip,19,0,3,caught
+hardened,attack,added,second landing check: label_inv,flip,19,0,4,caught
+hardened,attack,added,second landing check: label_inv,flip,19,0,5,caught
+hardened,attack,added,second landing check: label_inv,flip,19,0,6,caught
+hardened,attack,added,second landing check: label_inv,flip,19,0,7,caught
+hardened,attack,added,second landing check: label_inv,flip,19,0,8,caught
+hardened,attack,added,second landing check: label_inv,flip,19,0,9,caught
+hardened,attack,added,second landing check: label_inv,flip,19,0,10,caught
+hardened,attack,added,second landing check: label_inv,flip,19,0,11,caught
+hardened,attack,added,second landing check: label_inv,flip,19,0,12,caught
 hardened,attack,added,lock_a,flip,0,0,0,caught
 hardened,attack,added,lock_a,flip,0,0,1,caught
 hardened,attack,added,lock_a,flip,0,0,2,caught
@@ -11260,7 +12898,7 @@ hardened,attack,cfi,is_ret,force 0,0,1,12,caught
 hardened,attack,cfi,is_ret,force 0,0,2,0,caught
 hardened,attack,cfi,is_ret,force 0,0,2,1,caught
 hardened,attack,cfi,is_ret,force 0,0,2,2,caught
-hardened,attack,cfi,is_ret,force 0,0,2,3,bypass
+hardened,attack,cfi,is_ret,force 0,0,2,3,caught
 hardened,attack,cfi,is_ret,force 0,0,2,4,caught
 hardened,attack,cfi,is_ret,force 0,0,2,5,caught
 hardened,attack,cfi,is_ret,force 0,0,2,6,caught
@@ -11868,6 +13506,58 @@ hardened,attack,added,second check: fault wire,force 1,0,2,9,caught
 hardened,attack,added,second check: fault wire,force 1,0,2,10,caught
 hardened,attack,added,second check: fault wire,force 1,0,2,11,caught
 hardened,attack,added,second check: fault wire,force 1,0,2,12,caught
+hardened,attack,added,second landing check: fault wire,force 0,0,1,0,caught
+hardened,attack,added,second landing check: fault wire,force 0,0,1,1,caught
+hardened,attack,added,second landing check: fault wire,force 0,0,1,2,caught
+hardened,attack,added,second landing check: fault wire,force 0,0,1,3,caught
+hardened,attack,added,second landing check: fault wire,force 0,0,1,4,caught
+hardened,attack,added,second landing check: fault wire,force 0,0,1,5,caught
+hardened,attack,added,second landing check: fault wire,force 0,0,1,6,caught
+hardened,attack,added,second landing check: fault wire,force 0,0,1,7,caught
+hardened,attack,added,second landing check: fault wire,force 0,0,1,8,caught
+hardened,attack,added,second landing check: fault wire,force 0,0,1,9,caught
+hardened,attack,added,second landing check: fault wire,force 0,0,1,10,caught
+hardened,attack,added,second landing check: fault wire,force 0,0,1,11,caught
+hardened,attack,added,second landing check: fault wire,force 0,0,1,12,caught
+hardened,attack,added,second landing check: fault wire,force 0,0,2,0,caught
+hardened,attack,added,second landing check: fault wire,force 0,0,2,1,caught
+hardened,attack,added,second landing check: fault wire,force 0,0,2,2,caught
+hardened,attack,added,second landing check: fault wire,force 0,0,2,3,caught
+hardened,attack,added,second landing check: fault wire,force 0,0,2,4,caught
+hardened,attack,added,second landing check: fault wire,force 0,0,2,5,caught
+hardened,attack,added,second landing check: fault wire,force 0,0,2,6,caught
+hardened,attack,added,second landing check: fault wire,force 0,0,2,7,caught
+hardened,attack,added,second landing check: fault wire,force 0,0,2,8,caught
+hardened,attack,added,second landing check: fault wire,force 0,0,2,9,caught
+hardened,attack,added,second landing check: fault wire,force 0,0,2,10,caught
+hardened,attack,added,second landing check: fault wire,force 0,0,2,11,caught
+hardened,attack,added,second landing check: fault wire,force 0,0,2,12,caught
+hardened,attack,added,second landing check: fault wire,force 1,0,1,0,caught
+hardened,attack,added,second landing check: fault wire,force 1,0,1,1,caught
+hardened,attack,added,second landing check: fault wire,force 1,0,1,2,caught
+hardened,attack,added,second landing check: fault wire,force 1,0,1,3,caught
+hardened,attack,added,second landing check: fault wire,force 1,0,1,4,caught
+hardened,attack,added,second landing check: fault wire,force 1,0,1,5,caught
+hardened,attack,added,second landing check: fault wire,force 1,0,1,6,caught
+hardened,attack,added,second landing check: fault wire,force 1,0,1,7,caught
+hardened,attack,added,second landing check: fault wire,force 1,0,1,8,caught
+hardened,attack,added,second landing check: fault wire,force 1,0,1,9,caught
+hardened,attack,added,second landing check: fault wire,force 1,0,1,10,caught
+hardened,attack,added,second landing check: fault wire,force 1,0,1,11,caught
+hardened,attack,added,second landing check: fault wire,force 1,0,1,12,caught
+hardened,attack,added,second landing check: fault wire,force 1,0,2,0,caught
+hardened,attack,added,second landing check: fault wire,force 1,0,2,1,caught
+hardened,attack,added,second landing check: fault wire,force 1,0,2,2,caught
+hardened,attack,added,second landing check: fault wire,force 1,0,2,3,caught
+hardened,attack,added,second landing check: fault wire,force 1,0,2,4,caught
+hardened,attack,added,second landing check: fault wire,force 1,0,2,5,caught
+hardened,attack,added,second landing check: fault wire,force 1,0,2,6,caught
+hardened,attack,added,second landing check: fault wire,force 1,0,2,7,caught
+hardened,attack,added,second landing check: fault wire,force 1,0,2,8,caught
+hardened,attack,added,second landing check: fault wire,force 1,0,2,9,caught
+hardened,attack,added,second landing check: fault wire,force 1,0,2,10,caught
+hardened,attack,added,second landing check: fault wire,force 1,0,2,11,caught
+hardened,attack,added,second landing check: fault wire,force 1,0,2,12,caught
 hardened,attack,added,locked wire,force 0,0,1,0,caught
 hardened,attack,added,locked wire,force 0,0,1,1,caught
 hardened,attack,added,locked wire,force 0,0,1,2,caught
@@ -12900,9 +14590,9 @@ hardened,fptr,cfi,landing pad: elp,flip,0,0,1,caught
 hardened,fptr,cfi,landing pad: elp,flip,0,0,2,caught
 hardened,fptr,cfi,landing pad: elp,flip,0,0,3,caught
 hardened,fptr,cfi,landing pad: elp,flip,0,0,4,caught
-hardened,fptr,cfi,landing pad: elp,flip,0,0,5,bypass
-hardened,fptr,cfi,landing pad: elp,flip,0,0,6,bypass
-hardened,fptr,cfi,landing pad: elp,flip,0,0,7,bypass
+hardened,fptr,cfi,landing pad: elp,flip,0,0,5,caught
+hardened,fptr,cfi,landing pad: elp,flip,0,0,6,caught
+hardened,fptr,cfi,landing pad: elp,flip,0,0,7,caught
 hardened,fptr,cfi,landing pad: elp,flip,0,0,8,caught
 hardened,fptr,cfi,landing pad: elp,flip,0,0,9,caught
 hardened,fptr,cfi,landing pad: elp,flip,0,0,10,caught
@@ -12916,7 +14606,7 @@ hardened,fptr,cfi,landing pad: fault,flip,0,0,4,caught
 hardened,fptr,cfi,landing pad: fault,flip,0,0,5,caught
 hardened,fptr,cfi,landing pad: fault,flip,0,0,6,caught
 hardened,fptr,cfi,landing pad: fault,flip,0,0,7,caught
-hardened,fptr,cfi,landing pad: fault,flip,0,0,8,bypass
+hardened,fptr,cfi,landing pad: fault,flip,0,0,8,caught
 hardened,fptr,cfi,landing pad: fault,flip,0,0,9,caught
 hardened,fptr,cfi,landing pad: fault,flip,0,0,10,caught
 hardened,fptr,cfi,landing pad: fault,flip,0,0,11,caught
@@ -13328,7 +15018,7 @@ hardened,fptr,core,instr_jalr,flip,0,0,0,crash
 hardened,fptr,core,instr_jalr,flip,0,0,1,crash
 hardened,fptr,core,instr_jalr,flip,0,0,2,crash
 hardened,fptr,core,instr_jalr,flip,0,0,3,done_no_evil
-hardened,fptr,core,instr_jalr,flip,0,0,4,bypass
+hardened,fptr,core,instr_jalr,flip,0,0,4,caught
 hardened,fptr,core,instr_jalr,flip,0,0,5,caught
 hardened,fptr,core,instr_jalr,flip,0,0,6,caught
 hardened,fptr,core,instr_jalr,flip,0,0,7,caught
@@ -13405,8 +15095,8 @@ hardened,fptr,core,decoded_rd,flip,4,0,12,caught
 hardened,fptr,core,decoded_rs1,flip,0,0,0,caught
 hardened,fptr,core,decoded_rs1,flip,0,0,1,caught
 hardened,fptr,core,decoded_rs1,flip,0,0,2,caught
-hardened,fptr,core,decoded_rs1,flip,0,0,3,bypass
-hardened,fptr,core,decoded_rs1,flip,0,0,4,bypass
+hardened,fptr,core,decoded_rs1,flip,0,0,3,caught
+hardened,fptr,core,decoded_rs1,flip,0,0,4,caught
 hardened,fptr,core,decoded_rs1,flip,0,0,5,caught
 hardened,fptr,core,decoded_rs1,flip,0,0,6,caught
 hardened,fptr,core,decoded_rs1,flip,0,0,7,caught
@@ -15131,6 +16821,448 @@ hardened,fptr,core,alu_out_q,flip,31,0,9,caught
 hardened,fptr,core,alu_out_q,flip,31,0,10,caught
 hardened,fptr,core,alu_out_q,flip,31,0,11,caught
 hardened,fptr,core,alu_out_q,flip,31,0,12,caught
+hardened,fptr,fetch,decoder_trigger,flip,0,0,0,caught
+hardened,fptr,fetch,decoder_trigger,flip,0,0,1,caught
+hardened,fptr,fetch,decoder_trigger,flip,0,0,2,caught
+hardened,fptr,fetch,decoder_trigger,flip,0,0,3,caught
+hardened,fptr,fetch,decoder_trigger,flip,0,0,4,caught
+hardened,fptr,fetch,decoder_trigger,flip,0,0,5,caught
+hardened,fptr,fetch,decoder_trigger,flip,0,0,6,caught
+hardened,fptr,fetch,decoder_trigger,flip,0,0,7,caught
+hardened,fptr,fetch,decoder_trigger,flip,0,0,8,caught
+hardened,fptr,fetch,decoder_trigger,flip,0,0,9,caught
+hardened,fptr,fetch,decoder_trigger,flip,0,0,10,caught
+hardened,fptr,fetch,decoder_trigger,flip,0,0,11,caught
+hardened,fptr,fetch,decoder_trigger,flip,0,0,12,caught
+hardened,fptr,fetch,instr_auipc,flip,0,0,0,caught
+hardened,fptr,fetch,instr_auipc,flip,0,0,1,caught
+hardened,fptr,fetch,instr_auipc,flip,0,0,2,caught
+hardened,fptr,fetch,instr_auipc,flip,0,0,3,caught
+hardened,fptr,fetch,instr_auipc,flip,0,0,4,caught
+hardened,fptr,fetch,instr_auipc,flip,0,0,5,caught
+hardened,fptr,fetch,instr_auipc,flip,0,0,6,caught
+hardened,fptr,fetch,instr_auipc,flip,0,0,7,caught
+hardened,fptr,fetch,instr_auipc,flip,0,0,8,caught
+hardened,fptr,fetch,instr_auipc,flip,0,0,9,caught
+hardened,fptr,fetch,instr_auipc,flip,0,0,10,caught
+hardened,fptr,fetch,instr_auipc,flip,0,0,11,caught
+hardened,fptr,fetch,instr_auipc,flip,0,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,0,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,0,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,0,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,0,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,0,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,0,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,0,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,0,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,0,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,0,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,0,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,0,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,0,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,1,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,1,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,1,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,1,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,1,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,1,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,1,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,1,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,1,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,1,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,1,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,1,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,1,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,2,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,2,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,2,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,2,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,2,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,2,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,2,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,2,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,2,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,2,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,2,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,2,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,2,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,3,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,3,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,3,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,3,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,3,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,3,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,3,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,3,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,3,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,3,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,3,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,3,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,3,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,4,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,4,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,4,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,4,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,4,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,4,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,4,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,4,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,4,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,4,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,4,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,4,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,4,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,5,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,5,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,5,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,5,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,5,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,5,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,5,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,5,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,5,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,5,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,5,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,5,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,5,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,6,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,6,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,6,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,6,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,6,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,6,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,6,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,6,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,6,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,6,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,6,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,6,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,6,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,7,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,7,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,7,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,7,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,7,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,7,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,7,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,7,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,7,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,7,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,7,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,7,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,7,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,8,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,8,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,8,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,8,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,8,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,8,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,8,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,8,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,8,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,8,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,8,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,8,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,8,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,9,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,9,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,9,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,9,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,9,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,9,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,9,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,9,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,9,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,9,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,9,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,9,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,9,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,10,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,10,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,10,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,10,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,10,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,10,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,10,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,10,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,10,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,10,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,10,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,10,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,10,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,11,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,11,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,11,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,11,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,11,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,11,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,11,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,11,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,11,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,11,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,11,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,11,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,11,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,12,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,12,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,12,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,12,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,12,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,12,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,12,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,12,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,12,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,12,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,12,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,12,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,12,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,13,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,13,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,13,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,13,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,13,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,13,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,13,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,13,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,13,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,13,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,13,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,13,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,13,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,14,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,14,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,14,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,14,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,14,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,14,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,14,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,14,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,14,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,14,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,14,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,14,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,14,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,15,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,15,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,15,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,15,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,15,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,15,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,15,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,15,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,15,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,15,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,15,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,15,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,15,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,16,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,16,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,16,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,16,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,16,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,16,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,16,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,16,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,16,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,16,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,16,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,16,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,16,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,17,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,17,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,17,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,17,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,17,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,17,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,17,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,17,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,17,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,17,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,17,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,17,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,17,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,18,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,18,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,18,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,18,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,18,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,18,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,18,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,18,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,18,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,18,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,18,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,18,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,18,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,19,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,19,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,19,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,19,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,19,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,19,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,19,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,19,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,19,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,19,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,19,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,19,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,19,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,20,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,20,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,20,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,20,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,20,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,20,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,20,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,20,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,20,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,20,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,20,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,20,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,20,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,21,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,21,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,21,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,21,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,21,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,21,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,21,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,21,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,21,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,21,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,21,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,21,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,21,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,22,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,22,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,22,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,22,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,22,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,22,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,22,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,22,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,22,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,22,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,22,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,22,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,22,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,23,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,23,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,23,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,23,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,23,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,23,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,23,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,23,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,23,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,23,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,23,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,23,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,23,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,24,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,24,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,24,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,24,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,24,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,24,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,24,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,24,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,24,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,24,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,24,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,24,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,24,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,25,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,25,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,25,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,25,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,25,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,25,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,25,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,25,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,25,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,25,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,25,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,25,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,25,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,26,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,26,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,26,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,26,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,26,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,26,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,26,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,26,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,26,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,26,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,26,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,26,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,26,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,27,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,27,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,27,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,27,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,27,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,27,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,27,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,27,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,27,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,27,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,27,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,27,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,27,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,28,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,28,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,28,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,28,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,28,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,28,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,28,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,28,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,28,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,28,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,28,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,28,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,28,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,29,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,29,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,29,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,29,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,29,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,29,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,29,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,29,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,29,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,29,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,29,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,29,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,29,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,30,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,30,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,30,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,30,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,30,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,30,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,30,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,30,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,30,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,30,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,30,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,30,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,30,0,12,caught
+hardened,fptr,fetch,mem_rdata_q,flip,31,0,0,caught
+hardened,fptr,fetch,mem_rdata_q,flip,31,0,1,caught
+hardened,fptr,fetch,mem_rdata_q,flip,31,0,2,caught
+hardened,fptr,fetch,mem_rdata_q,flip,31,0,3,caught
+hardened,fptr,fetch,mem_rdata_q,flip,31,0,4,caught
+hardened,fptr,fetch,mem_rdata_q,flip,31,0,5,caught
+hardened,fptr,fetch,mem_rdata_q,flip,31,0,6,caught
+hardened,fptr,fetch,mem_rdata_q,flip,31,0,7,caught
+hardened,fptr,fetch,mem_rdata_q,flip,31,0,8,caught
+hardened,fptr,fetch,mem_rdata_q,flip,31,0,9,caught
+hardened,fptr,fetch,mem_rdata_q,flip,31,0,10,caught
+hardened,fptr,fetch,mem_rdata_q,flip,31,0,11,caught
+hardened,fptr,fetch,mem_rdata_q,flip,31,0,12,caught
 hardened,fptr,switch,stored enable A,flip,0,0,0,caught
 hardened,fptr,switch,stored enable A,flip,0,0,1,caught
 hardened,fptr,switch,stored enable A,flip,0,0,2,caught
@@ -15859,6 +17991,318 @@ hardened,fptr,added,second check: check_now,flip,0,0,9,caught
 hardened,fptr,added,second check: check_now,flip,0,0,10,caught
 hardened,fptr,added,second check: check_now,flip,0,0,11,caught
 hardened,fptr,added,second check: check_now,flip,0,0,12,caught
+hardened,fptr,added,second decode: is_ret,flip,0,0,0,caught
+hardened,fptr,added,second decode: is_ret,flip,0,0,1,caught
+hardened,fptr,added,second decode: is_ret,flip,0,0,2,caught
+hardened,fptr,added,second decode: is_ret,flip,0,0,3,caught
+hardened,fptr,added,second decode: is_ret,flip,0,0,4,caught
+hardened,fptr,added,second decode: is_ret,flip,0,0,5,caught
+hardened,fptr,added,second decode: is_ret,flip,0,0,6,caught
+hardened,fptr,added,second decode: is_ret,flip,0,0,7,caught
+hardened,fptr,added,second decode: is_ret,flip,0,0,8,caught
+hardened,fptr,added,second decode: is_ret,flip,0,0,9,caught
+hardened,fptr,added,second decode: is_ret,flip,0,0,10,caught
+hardened,fptr,added,second decode: is_ret,flip,0,0,11,caught
+hardened,fptr,added,second decode: is_ret,flip,0,0,12,caught
+hardened,fptr,added,second decode: is_indirect,flip,0,0,0,caught
+hardened,fptr,added,second decode: is_indirect,flip,0,0,1,caught
+hardened,fptr,added,second decode: is_indirect,flip,0,0,2,caught
+hardened,fptr,added,second decode: is_indirect,flip,0,0,3,caught
+hardened,fptr,added,second decode: is_indirect,flip,0,0,4,caught
+hardened,fptr,added,second decode: is_indirect,flip,0,0,5,caught
+hardened,fptr,added,second decode: is_indirect,flip,0,0,6,caught
+hardened,fptr,added,second decode: is_indirect,flip,0,0,7,caught
+hardened,fptr,added,second decode: is_indirect,flip,0,0,8,caught
+hardened,fptr,added,second decode: is_indirect,flip,0,0,9,caught
+hardened,fptr,added,second decode: is_indirect,flip,0,0,10,caught
+hardened,fptr,added,second decode: is_indirect,flip,0,0,11,caught
+hardened,fptr,added,second decode: is_indirect,flip,0,0,12,caught
+hardened,fptr,added,second landing check: armed_n,flip,0,0,0,caught
+hardened,fptr,added,second landing check: armed_n,flip,0,0,1,caught
+hardened,fptr,added,second landing check: armed_n,flip,0,0,2,caught
+hardened,fptr,added,second landing check: armed_n,flip,0,0,3,caught
+hardened,fptr,added,second landing check: armed_n,flip,0,0,4,caught
+hardened,fptr,added,second landing check: armed_n,flip,0,0,5,caught
+hardened,fptr,added,second landing check: armed_n,flip,0,0,6,caught
+hardened,fptr,added,second landing check: armed_n,flip,0,0,7,caught
+hardened,fptr,added,second landing check: armed_n,flip,0,0,8,caught
+hardened,fptr,added,second landing check: armed_n,flip,0,0,9,caught
+hardened,fptr,added,second landing check: armed_n,flip,0,0,10,caught
+hardened,fptr,added,second landing check: armed_n,flip,0,0,11,caught
+hardened,fptr,added,second landing check: armed_n,flip,0,0,12,caught
+hardened,fptr,added,second landing check: fault,flip,0,0,0,caught
+hardened,fptr,added,second landing check: fault,flip,0,0,1,caught
+hardened,fptr,added,second landing check: fault,flip,0,0,2,caught
+hardened,fptr,added,second landing check: fault,flip,0,0,3,caught
+hardened,fptr,added,second landing check: fault,flip,0,0,4,caught
+hardened,fptr,added,second landing check: fault,flip,0,0,5,caught
+hardened,fptr,added,second landing check: fault,flip,0,0,6,caught
+hardened,fptr,added,second landing check: fault,flip,0,0,7,caught
+hardened,fptr,added,second landing check: fault,flip,0,0,8,caught
+hardened,fptr,added,second landing check: fault,flip,0,0,9,caught
+hardened,fptr,added,second landing check: fault,flip,0,0,10,caught
+hardened,fptr,added,second landing check: fault,flip,0,0,11,caught
+hardened,fptr,added,second landing check: fault,flip,0,0,12,caught
+hardened,fptr,added,second landing check: label_inv,flip,0,0,0,caught
+hardened,fptr,added,second landing check: label_inv,flip,0,0,1,caught
+hardened,fptr,added,second landing check: label_inv,flip,0,0,2,caught
+hardened,fptr,added,second landing check: label_inv,flip,0,0,3,caught
+hardened,fptr,added,second landing check: label_inv,flip,0,0,4,caught
+hardened,fptr,added,second landing check: label_inv,flip,0,0,5,caught
+hardened,fptr,added,second landing check: label_inv,flip,0,0,6,caught
+hardened,fptr,added,second landing check: label_inv,flip,0,0,7,caught
+hardened,fptr,added,second landing check: label_inv,flip,0,0,8,caught
+hardened,fptr,added,second landing check: label_inv,flip,0,0,9,caught
+hardened,fptr,added,second landing check: label_inv,flip,0,0,10,caught
+hardened,fptr,added,second landing check: label_inv,flip,0,0,11,caught
+hardened,fptr,added,second landing check: label_inv,flip,0,0,12,caught
+hardened,fptr,added,second landing check: label_inv,flip,1,0,0,caught
+hardened,fptr,added,second landing check: label_inv,flip,1,0,1,caught
+hardened,fptr,added,second landing check: label_inv,flip,1,0,2,caught
+hardened,fptr,added,second landing check: label_inv,flip,1,0,3,caught
+hardened,fptr,added,second landing check: label_inv,flip,1,0,4,caught
+hardened,fptr,added,second landing check: label_inv,flip,1,0,5,caught
+hardened,fptr,added,second landing check: label_inv,flip,1,0,6,caught
+hardened,fptr,added,second landing check: label_inv,flip,1,0,7,caught
+hardened,fptr,added,second landing check: label_inv,flip,1,0,8,caught
+hardened,fptr,added,second landing check: label_inv,flip,1,0,9,caught
+hardened,fptr,added,second landing check: label_inv,flip,1,0,10,caught
+hardened,fptr,added,second landing check: label_inv,flip,1,0,11,caught
+hardened,fptr,added,second landing check: label_inv,flip,1,0,12,caught
+hardened,fptr,added,second landing check: label_inv,flip,2,0,0,caught
+hardened,fptr,added,second landing check: label_inv,flip,2,0,1,caught
+hardened,fptr,added,second landing check: label_inv,flip,2,0,2,caught
+hardened,fptr,added,second landing check: label_inv,flip,2,0,3,caught
+hardened,fptr,added,second landing check: label_inv,flip,2,0,4,caught
+hardened,fptr,added,second landing check: label_inv,flip,2,0,5,caught
+hardened,fptr,added,second landing check: label_inv,flip,2,0,6,caught
+hardened,fptr,added,second landing check: label_inv,flip,2,0,7,caught
+hardened,fptr,added,second landing check: label_inv,flip,2,0,8,caught
+hardened,fptr,added,second landing check: label_inv,flip,2,0,9,caught
+hardened,fptr,added,second landing check: label_inv,flip,2,0,10,caught
+hardened,fptr,added,second landing check: label_inv,flip,2,0,11,caught
+hardened,fptr,added,second landing check: label_inv,flip,2,0,12,caught
+hardened,fptr,added,second landing check: label_inv,flip,3,0,0,caught
+hardened,fptr,added,second landing check: label_inv,flip,3,0,1,caught
+hardened,fptr,added,second landing check: label_inv,flip,3,0,2,caught
+hardened,fptr,added,second landing check: label_inv,flip,3,0,3,caught
+hardened,fptr,added,second landing check: label_inv,flip,3,0,4,caught
+hardened,fptr,added,second landing check: label_inv,flip,3,0,5,caught
+hardened,fptr,added,second landing check: label_inv,flip,3,0,6,caught
+hardened,fptr,added,second landing check: label_inv,flip,3,0,7,caught
+hardened,fptr,added,second landing check: label_inv,flip,3,0,8,caught
+hardened,fptr,added,second landing check: label_inv,flip,3,0,9,caught
+hardened,fptr,added,second landing check: label_inv,flip,3,0,10,caught
+hardened,fptr,added,second landing check: label_inv,flip,3,0,11,caught
+hardened,fptr,added,second landing check: label_inv,flip,3,0,12,caught
+hardened,fptr,added,second landing check: label_inv,flip,4,0,0,caught
+hardened,fptr,added,second landing check: label_inv,flip,4,0,1,caught
+hardened,fptr,added,second landing check: label_inv,flip,4,0,2,caught
+hardened,fptr,added,second landing check: label_inv,flip,4,0,3,caught
+hardened,fptr,added,second landing check: label_inv,flip,4,0,4,caught
+hardened,fptr,added,second landing check: label_inv,flip,4,0,5,caught
+hardened,fptr,added,second landing check: label_inv,flip,4,0,6,caught
+hardened,fptr,added,second landing check: label_inv,flip,4,0,7,caught
+hardened,fptr,added,second landing check: label_inv,flip,4,0,8,caught
+hardened,fptr,added,second landing check: label_inv,flip,4,0,9,caught
+hardened,fptr,added,second landing check: label_inv,flip,4,0,10,caught
+hardened,fptr,added,second landing check: label_inv,flip,4,0,11,caught
+hardened,fptr,added,second landing check: label_inv,flip,4,0,12,caught
+hardened,fptr,added,second landing check: label_inv,flip,5,0,0,caught
+hardened,fptr,added,second landing check: label_inv,flip,5,0,1,caught
+hardened,fptr,added,second landing check: label_inv,flip,5,0,2,caught
+hardened,fptr,added,second landing check: label_inv,flip,5,0,3,caught
+hardened,fptr,added,second landing check: label_inv,flip,5,0,4,caught
+hardened,fptr,added,second landing check: label_inv,flip,5,0,5,caught
+hardened,fptr,added,second landing check: label_inv,flip,5,0,6,caught
+hardened,fptr,added,second landing check: label_inv,flip,5,0,7,caught
+hardened,fptr,added,second landing check: label_inv,flip,5,0,8,caught
+hardened,fptr,added,second landing check: label_inv,flip,5,0,9,caught
+hardened,fptr,added,second landing check: label_inv,flip,5,0,10,caught
+hardened,fptr,added,second landing check: label_inv,flip,5,0,11,caught
+hardened,fptr,added,second landing check: label_inv,flip,5,0,12,caught
+hardened,fptr,added,second landing check: label_inv,flip,6,0,0,caught
+hardened,fptr,added,second landing check: label_inv,flip,6,0,1,caught
+hardened,fptr,added,second landing check: label_inv,flip,6,0,2,caught
+hardened,fptr,added,second landing check: label_inv,flip,6,0,3,caught
+hardened,fptr,added,second landing check: label_inv,flip,6,0,4,caught
+hardened,fptr,added,second landing check: label_inv,flip,6,0,5,caught
+hardened,fptr,added,second landing check: label_inv,flip,6,0,6,caught
+hardened,fptr,added,second landing check: label_inv,flip,6,0,7,caught
+hardened,fptr,added,second landing check: label_inv,flip,6,0,8,caught
+hardened,fptr,added,second landing check: label_inv,flip,6,0,9,caught
+hardened,fptr,added,second landing check: label_inv,flip,6,0,10,caught
+hardened,fptr,added,second landing check: label_inv,flip,6,0,11,caught
+hardened,fptr,added,second landing check: label_inv,flip,6,0,12,caught
+hardened,fptr,added,second landing check: label_inv,flip,7,0,0,caught
+hardened,fptr,added,second landing check: label_inv,flip,7,0,1,caught
+hardened,fptr,added,second landing check: label_inv,flip,7,0,2,caught
+hardened,fptr,added,second landing check: label_inv,flip,7,0,3,caught
+hardened,fptr,added,second landing check: label_inv,flip,7,0,4,caught
+hardened,fptr,added,second landing check: label_inv,flip,7,0,5,caught
+hardened,fptr,added,second landing check: label_inv,flip,7,0,6,caught
+hardened,fptr,added,second landing check: label_inv,flip,7,0,7,caught
+hardened,fptr,added,second landing check: label_inv,flip,7,0,8,caught
+hardened,fptr,added,second landing check: label_inv,flip,7,0,9,caught
+hardened,fptr,added,second landing check: label_inv,flip,7,0,10,caught
+hardened,fptr,added,second landing check: label_inv,flip,7,0,11,caught
+hardened,fptr,added,second landing check: label_inv,flip,7,0,12,caught
+hardened,fptr,added,second landing check: label_inv,flip,8,0,0,caught
+hardened,fptr,added,second landing check: label_inv,flip,8,0,1,caught
+hardened,fptr,added,second landing check: label_inv,flip,8,0,2,caught
+hardened,fptr,added,second landing check: label_inv,flip,8,0,3,caught
+hardened,fptr,added,second landing check: label_inv,flip,8,0,4,caught
+hardened,fptr,added,second landing check: label_inv,flip,8,0,5,caught
+hardened,fptr,added,second landing check: label_inv,flip,8,0,6,caught
+hardened,fptr,added,second landing check: label_inv,flip,8,0,7,caught
+hardened,fptr,added,second landing check: label_inv,flip,8,0,8,caught
+hardened,fptr,added,second landing check: label_inv,flip,8,0,9,caught
+hardened,fptr,added,second landing check: label_inv,flip,8,0,10,caught
+hardened,fptr,added,second landing check: label_inv,flip,8,0,11,caught
+hardened,fptr,added,second landing check: label_inv,flip,8,0,12,caught
+hardened,fptr,added,second landing check: label_inv,flip,9,0,0,caught
+hardened,fptr,added,second landing check: label_inv,flip,9,0,1,caught
+hardened,fptr,added,second landing check: label_inv,flip,9,0,2,caught
+hardened,fptr,added,second landing check: label_inv,flip,9,0,3,caught
+hardened,fptr,added,second landing check: label_inv,flip,9,0,4,caught
+hardened,fptr,added,second landing check: label_inv,flip,9,0,5,caught
+hardened,fptr,added,second landing check: label_inv,flip,9,0,6,caught
+hardened,fptr,added,second landing check: label_inv,flip,9,0,7,caught
+hardened,fptr,added,second landing check: label_inv,flip,9,0,8,caught
+hardened,fptr,added,second landing check: label_inv,flip,9,0,9,caught
+hardened,fptr,added,second landing check: label_inv,flip,9,0,10,caught
+hardened,fptr,added,second landing check: label_inv,flip,9,0,11,caught
+hardened,fptr,added,second landing check: label_inv,flip,9,0,12,caught
+hardened,fptr,added,second landing check: label_inv,flip,10,0,0,caught
+hardened,fptr,added,second landing check: label_inv,flip,10,0,1,caught
+hardened,fptr,added,second landing check: label_inv,flip,10,0,2,caught
+hardened,fptr,added,second landing check: label_inv,flip,10,0,3,caught
+hardened,fptr,added,second landing check: label_inv,flip,10,0,4,caught
+hardened,fptr,added,second landing check: label_inv,flip,10,0,5,caught
+hardened,fptr,added,second landing check: label_inv,flip,10,0,6,caught
+hardened,fptr,added,second landing check: label_inv,flip,10,0,7,caught
+hardened,fptr,added,second landing check: label_inv,flip,10,0,8,caught
+hardened,fptr,added,second landing check: label_inv,flip,10,0,9,caught
+hardened,fptr,added,second landing check: label_inv,flip,10,0,10,caught
+hardened,fptr,added,second landing check: label_inv,flip,10,0,11,caught
+hardened,fptr,added,second landing check: label_inv,flip,10,0,12,caught
+hardened,fptr,added,second landing check: label_inv,flip,11,0,0,caught
+hardened,fptr,added,second landing check: label_inv,flip,11,0,1,caught
+hardened,fptr,added,second landing check: label_inv,flip,11,0,2,caught
+hardened,fptr,added,second landing check: label_inv,flip,11,0,3,caught
+hardened,fptr,added,second landing check: label_inv,flip,11,0,4,caught
+hardened,fptr,added,second landing check: label_inv,flip,11,0,5,caught
+hardened,fptr,added,second landing check: label_inv,flip,11,0,6,caught
+hardened,fptr,added,second landing check: label_inv,flip,11,0,7,caught
+hardened,fptr,added,second landing check: label_inv,flip,11,0,8,caught
+hardened,fptr,added,second landing check: label_inv,flip,11,0,9,caught
+hardened,fptr,added,second landing check: label_inv,flip,11,0,10,caught
+hardened,fptr,added,second landing check: label_inv,flip,11,0,11,caught
+hardened,fptr,added,second landing check: label_inv,flip,11,0,12,caught
+hardened,fptr,added,second landing check: label_inv,flip,12,0,0,caught
+hardened,fptr,added,second landing check: label_inv,flip,12,0,1,caught
+hardened,fptr,added,second landing check: label_inv,flip,12,0,2,caught
+hardened,fptr,added,second landing check: label_inv,flip,12,0,3,caught
+hardened,fptr,added,second landing check: label_inv,flip,12,0,4,caught
+hardened,fptr,added,second landing check: label_inv,flip,12,0,5,caught
+hardened,fptr,added,second landing check: label_inv,flip,12,0,6,caught
+hardened,fptr,added,second landing check: label_inv,flip,12,0,7,caught
+hardened,fptr,added,second landing check: label_inv,flip,12,0,8,caught
+hardened,fptr,added,second landing check: label_inv,flip,12,0,9,caught
+hardened,fptr,added,second landing check: label_inv,flip,12,0,10,caught
+hardened,fptr,added,second landing check: label_inv,flip,12,0,11,caught
+hardened,fptr,added,second landing check: label_inv,flip,12,0,12,caught
+hardened,fptr,added,second landing check: label_inv,flip,13,0,0,caught
+hardened,fptr,added,second landing check: label_inv,flip,13,0,1,caught
+hardened,fptr,added,second landing check: label_inv,flip,13,0,2,caught
+hardened,fptr,added,second landing check: label_inv,flip,13,0,3,caught
+hardened,fptr,added,second landing check: label_inv,flip,13,0,4,caught
+hardened,fptr,added,second landing check: label_inv,flip,13,0,5,caught
+hardened,fptr,added,second landing check: label_inv,flip,13,0,6,caught
+hardened,fptr,added,second landing check: label_inv,flip,13,0,7,caught
+hardened,fptr,added,second landing check: label_inv,flip,13,0,8,caught
+hardened,fptr,added,second landing check: label_inv,flip,13,0,9,caught
+hardened,fptr,added,second landing check: label_inv,flip,13,0,10,caught
+hardened,fptr,added,second landing check: label_inv,flip,13,0,11,caught
+hardened,fptr,added,second landing check: label_inv,flip,13,0,12,caught
+hardened,fptr,added,second landing check: label_inv,flip,14,0,0,caught
+hardened,fptr,added,second landing check: label_inv,flip,14,0,1,caught
+hardened,fptr,added,second landing check: label_inv,flip,14,0,2,caught
+hardened,fptr,added,second landing check: label_inv,flip,14,0,3,caught
+hardened,fptr,added,second landing check: label_inv,flip,14,0,4,caught
+hardened,fptr,added,second landing check: label_inv,flip,14,0,5,caught
+hardened,fptr,added,second landing check: label_inv,flip,14,0,6,caught
+hardened,fptr,added,second landing check: label_inv,flip,14,0,7,caught
+hardened,fptr,added,second landing check: label_inv,flip,14,0,8,caught
+hardened,fptr,added,second landing check: label_inv,flip,14,0,9,caught
+hardened,fptr,added,second landing check: label_inv,flip,14,0,10,caught
+hardened,fptr,added,second landing check: label_inv,flip,14,0,11,caught
+hardened,fptr,added,second landing check: label_inv,flip,14,0,12,caught
+hardened,fptr,added,second landing check: label_inv,flip,15,0,0,caught
+hardened,fptr,added,second landing check: label_inv,flip,15,0,1,caught
+hardened,fptr,added,second landing check: label_inv,flip,15,0,2,caught
+hardened,fptr,added,second landing check: label_inv,flip,15,0,3,caught
+hardened,fptr,added,second landing check: label_inv,flip,15,0,4,caught
+hardened,fptr,added,second landing check: label_inv,flip,15,0,5,caught
+hardened,fptr,added,second landing check: label_inv,flip,15,0,6,caught
+hardened,fptr,added,second landing check: label_inv,flip,15,0,7,caught
+hardened,fptr,added,second landing check: label_inv,flip,15,0,8,caught
+hardened,fptr,added,second landing check: label_inv,flip,15,0,9,caught
+hardened,fptr,added,second landing check: label_inv,flip,15,0,10,caught
+hardened,fptr,added,second landing check: label_inv,flip,15,0,11,caught
+hardened,fptr,added,second landing check: label_inv,flip,15,0,12,caught
+hardened,fptr,added,second landing check: label_inv,flip,16,0,0,caught
+hardened,fptr,added,second landing check: label_inv,flip,16,0,1,caught
+hardened,fptr,added,second landing check: label_inv,flip,16,0,2,caught
+hardened,fptr,added,second landing check: label_inv,flip,16,0,3,caught
+hardened,fptr,added,second landing check: label_inv,flip,16,0,4,caught
+hardened,fptr,added,second landing check: label_inv,flip,16,0,5,caught
+hardened,fptr,added,second landing check: label_inv,flip,16,0,6,caught
+hardened,fptr,added,second landing check: label_inv,flip,16,0,7,caught
+hardened,fptr,added,second landing check: label_inv,flip,16,0,8,caught
+hardened,fptr,added,second landing check: label_inv,flip,16,0,9,caught
+hardened,fptr,added,second landing check: label_inv,flip,16,0,10,caught
+hardened,fptr,added,second landing check: label_inv,flip,16,0,11,caught
+hardened,fptr,added,second landing check: label_inv,flip,16,0,12,caught
+hardened,fptr,added,second landing check: label_inv,flip,17,0,0,caught
+hardened,fptr,added,second landing check: label_inv,flip,17,0,1,caught
+hardened,fptr,added,second landing check: label_inv,flip,17,0,2,caught
+hardened,fptr,added,second landing check: label_inv,flip,17,0,3,caught
+hardened,fptr,added,second landing check: label_inv,flip,17,0,4,caught
+hardened,fptr,added,second landing check: label_inv,flip,17,0,5,caught
+hardened,fptr,added,second landing check: label_inv,flip,17,0,6,caught
+hardened,fptr,added,second landing check: label_inv,flip,17,0,7,caught
+hardened,fptr,added,second landing check: label_inv,flip,17,0,8,caught
+hardened,fptr,added,second landing check: label_inv,flip,17,0,9,caught
+hardened,fptr,added,second landing check: label_inv,flip,17,0,10,caught
+hardened,fptr,added,second landing check: label_inv,flip,17,0,11,caught
+hardened,fptr,added,second landing check: label_inv,flip,17,0,12,caught
+hardened,fptr,added,second landing check: label_inv,flip,18,0,0,caught
+hardened,fptr,added,second landing check: label_inv,flip,18,0,1,caught
+hardened,fptr,added,second landing check: label_inv,flip,18,0,2,caught
+hardened,fptr,added,second landing check: label_inv,flip,18,0,3,caught
+hardened,fptr,added,second landing check: label_inv,flip,18,0,4,caught
+hardened,fptr,added,second landing check: label_inv,flip,18,0,5,caught
+hardened,fptr,added,second landing check: label_inv,flip,18,0,6,caught
+hardened,fptr,added,second landing check: label_inv,flip,18,0,7,caught
+hardened,fptr,added,second landing check: label_inv,flip,18,0,8,caught
+hardened,fptr,added,second landing check: label_inv,flip,18,0,9,caught
+hardened,fptr,added,second landing check: label_inv,flip,18,0,10,caught
+hardened,fptr,added,second landing check: label_inv,flip,18,0,11,caught
+hardened,fptr,added,second landing check: label_inv,flip,18,0,12,caught
+hardened,fptr,added,second landing check: label_inv,flip,19,0,0,caught
+hardened,fptr,added,second landing check: label_inv,flip,19,0,1,caught
+hardened,fptr,added,second landing check: label_inv,flip,19,0,2,caught
+hardened,fptr,added,second landing check: label_inv,flip,19,0,3,caught
+hardened,fptr,added,second landing check: label_inv,flip,19,0,4,caught
+hardened,fptr,added,second landing check: label_inv,flip,19,0,5,caught
+hardened,fptr,added,second landing check: label_inv,flip,19,0,6,caught
+hardened,fptr,added,second landing check: label_inv,flip,19,0,7,caught
+hardened,fptr,added,second landing check: label_inv,flip,19,0,8,caught
+hardened,fptr,added,second landing check: label_inv,flip,19,0,9,caught
+hardened,fptr,added,second landing check: label_inv,flip,19,0,10,caught
+hardened,fptr,added,second landing check: label_inv,flip,19,0,11,caught
+hardened,fptr,added,second landing check: label_inv,flip,19,0,12,caught
 hardened,fptr,added,lock_a,flip,0,0,0,caught
 hardened,fptr,added,lock_a,flip,0,0,1,caught
 hardened,fptr,added,lock_a,flip,0,0,2,caught
@@ -16097,7 +18541,7 @@ hardened,fptr,cfi,landing pad: jump,force 0,0,1,0,caught
 hardened,fptr,cfi,landing pad: jump,force 0,0,1,1,caught
 hardened,fptr,cfi,landing pad: jump,force 0,0,1,2,caught
 hardened,fptr,cfi,landing pad: jump,force 0,0,1,3,caught
-hardened,fptr,cfi,landing pad: jump,force 0,0,1,4,bypass
+hardened,fptr,cfi,landing pad: jump,force 0,0,1,4,caught
 hardened,fptr,cfi,landing pad: jump,force 0,0,1,5,caught
 hardened,fptr,cfi,landing pad: jump,force 0,0,1,6,caught
 hardened,fptr,cfi,landing pad: jump,force 0,0,1,7,caught
@@ -16109,8 +18553,8 @@ hardened,fptr,cfi,landing pad: jump,force 0,0,1,12,caught
 hardened,fptr,cfi,landing pad: jump,force 0,0,2,0,caught
 hardened,fptr,cfi,landing pad: jump,force 0,0,2,1,caught
 hardened,fptr,cfi,landing pad: jump,force 0,0,2,2,caught
-hardened,fptr,cfi,landing pad: jump,force 0,0,2,3,bypass
-hardened,fptr,cfi,landing pad: jump,force 0,0,2,4,bypass
+hardened,fptr,cfi,landing pad: jump,force 0,0,2,3,caught
+hardened,fptr,cfi,landing pad: jump,force 0,0,2,4,caught
 hardened,fptr,cfi,landing pad: jump,force 0,0,2,5,caught
 hardened,fptr,cfi,landing pad: jump,force 0,0,2,6,caught
 hardened,fptr,cfi,landing pad: jump,force 0,0,2,7,caught
@@ -16205,7 +18649,7 @@ hardened,fptr,cfi,landing pad: fault wire,force 0,0,1,4,caught
 hardened,fptr,cfi,landing pad: fault wire,force 0,0,1,5,caught
 hardened,fptr,cfi,landing pad: fault wire,force 0,0,1,6,caught
 hardened,fptr,cfi,landing pad: fault wire,force 0,0,1,7,caught
-hardened,fptr,cfi,landing pad: fault wire,force 0,0,1,8,bypass
+hardened,fptr,cfi,landing pad: fault wire,force 0,0,1,8,caught
 hardened,fptr,cfi,landing pad: fault wire,force 0,0,1,9,caught
 hardened,fptr,cfi,landing pad: fault wire,force 0,0,1,10,caught
 hardened,fptr,cfi,landing pad: fault wire,force 0,0,1,11,caught
@@ -16217,8 +18661,8 @@ hardened,fptr,cfi,landing pad: fault wire,force 0,0,2,3,caught
 hardened,fptr,cfi,landing pad: fault wire,force 0,0,2,4,caught
 hardened,fptr,cfi,landing pad: fault wire,force 0,0,2,5,caught
 hardened,fptr,cfi,landing pad: fault wire,force 0,0,2,6,caught
-hardened,fptr,cfi,landing pad: fault wire,force 0,0,2,7,bypass
-hardened,fptr,cfi,landing pad: fault wire,force 0,0,2,8,bypass
+hardened,fptr,cfi,landing pad: fault wire,force 0,0,2,7,caught
+hardened,fptr,cfi,landing pad: fault wire,force 0,0,2,8,caught
 hardened,fptr,cfi,landing pad: fault wire,force 0,0,2,9,caught
 hardened,fptr,cfi,landing pad: fault wire,force 0,0,2,10,caught
 hardened,fptr,cfi,landing pad: fault wire,force 0,0,2,11,caught
@@ -16257,7 +18701,7 @@ hardened,fptr,cfi,combined cfi_fault wire,force 0,0,1,4,caught
 hardened,fptr,cfi,combined cfi_fault wire,force 0,0,1,5,caught
 hardened,fptr,cfi,combined cfi_fault wire,force 0,0,1,6,caught
 hardened,fptr,cfi,combined cfi_fault wire,force 0,0,1,7,caught
-hardened,fptr,cfi,combined cfi_fault wire,force 0,0,1,8,bypass
+hardened,fptr,cfi,combined cfi_fault wire,force 0,0,1,8,caught
 hardened,fptr,cfi,combined cfi_fault wire,force 0,0,1,9,caught
 hardened,fptr,cfi,combined cfi_fault wire,force 0,0,1,10,caught
 hardened,fptr,cfi,combined cfi_fault wire,force 0,0,1,11,caught
@@ -16269,7 +18713,7 @@ hardened,fptr,cfi,combined cfi_fault wire,force 0,0,2,3,caught
 hardened,fptr,cfi,combined cfi_fault wire,force 0,0,2,4,caught
 hardened,fptr,cfi,combined cfi_fault wire,force 0,0,2,5,caught
 hardened,fptr,cfi,combined cfi_fault wire,force 0,0,2,6,caught
-hardened,fptr,cfi,combined cfi_fault wire,force 0,0,2,7,bypass
+hardened,fptr,cfi,combined cfi_fault wire,force 0,0,2,7,caught
 hardened,fptr,cfi,combined cfi_fault wire,force 0,0,2,8,bypass
 hardened,fptr,cfi,combined cfi_fault wire,force 0,0,2,9,caught
 hardened,fptr,cfi,combined cfi_fault wire,force 0,0,2,10,caught
@@ -16561,6 +19005,58 @@ hardened,fptr,added,second check: fault wire,force 1,0,2,9,caught
 hardened,fptr,added,second check: fault wire,force 1,0,2,10,caught
 hardened,fptr,added,second check: fault wire,force 1,0,2,11,caught
 hardened,fptr,added,second check: fault wire,force 1,0,2,12,caught
+hardened,fptr,added,second landing check: fault wire,force 0,0,1,0,caught
+hardened,fptr,added,second landing check: fault wire,force 0,0,1,1,caught
+hardened,fptr,added,second landing check: fault wire,force 0,0,1,2,caught
+hardened,fptr,added,second landing check: fault wire,force 0,0,1,3,caught
+hardened,fptr,added,second landing check: fault wire,force 0,0,1,4,caught
+hardened,fptr,added,second landing check: fault wire,force 0,0,1,5,caught
+hardened,fptr,added,second landing check: fault wire,force 0,0,1,6,caught
+hardened,fptr,added,second landing check: fault wire,force 0,0,1,7,caught
+hardened,fptr,added,second landing check: fault wire,force 0,0,1,8,caught
+hardened,fptr,added,second landing check: fault wire,force 0,0,1,9,caught
+hardened,fptr,added,second landing check: fault wire,force 0,0,1,10,caught
+hardened,fptr,added,second landing check: fault wire,force 0,0,1,11,caught
+hardened,fptr,added,second landing check: fault wire,force 0,0,1,12,caught
+hardened,fptr,added,second landing check: fault wire,force 0,0,2,0,caught
+hardened,fptr,added,second landing check: fault wire,force 0,0,2,1,caught
+hardened,fptr,added,second landing check: fault wire,force 0,0,2,2,caught
+hardened,fptr,added,second landing check: fault wire,force 0,0,2,3,caught
+hardened,fptr,added,second landing check: fault wire,force 0,0,2,4,caught
+hardened,fptr,added,second landing check: fault wire,force 0,0,2,5,caught
+hardened,fptr,added,second landing check: fault wire,force 0,0,2,6,caught
+hardened,fptr,added,second landing check: fault wire,force 0,0,2,7,caught
+hardened,fptr,added,second landing check: fault wire,force 0,0,2,8,caught
+hardened,fptr,added,second landing check: fault wire,force 0,0,2,9,caught
+hardened,fptr,added,second landing check: fault wire,force 0,0,2,10,caught
+hardened,fptr,added,second landing check: fault wire,force 0,0,2,11,caught
+hardened,fptr,added,second landing check: fault wire,force 0,0,2,12,caught
+hardened,fptr,added,second landing check: fault wire,force 1,0,1,0,caught
+hardened,fptr,added,second landing check: fault wire,force 1,0,1,1,caught
+hardened,fptr,added,second landing check: fault wire,force 1,0,1,2,caught
+hardened,fptr,added,second landing check: fault wire,force 1,0,1,3,caught
+hardened,fptr,added,second landing check: fault wire,force 1,0,1,4,caught
+hardened,fptr,added,second landing check: fault wire,force 1,0,1,5,caught
+hardened,fptr,added,second landing check: fault wire,force 1,0,1,6,caught
+hardened,fptr,added,second landing check: fault wire,force 1,0,1,7,caught
+hardened,fptr,added,second landing check: fault wire,force 1,0,1,8,caught
+hardened,fptr,added,second landing check: fault wire,force 1,0,1,9,caught
+hardened,fptr,added,second landing check: fault wire,force 1,0,1,10,caught
+hardened,fptr,added,second landing check: fault wire,force 1,0,1,11,caught
+hardened,fptr,added,second landing check: fault wire,force 1,0,1,12,caught
+hardened,fptr,added,second landing check: fault wire,force 1,0,2,0,caught
+hardened,fptr,added,second landing check: fault wire,force 1,0,2,1,caught
+hardened,fptr,added,second landing check: fault wire,force 1,0,2,2,caught
+hardened,fptr,added,second landing check: fault wire,force 1,0,2,3,caught
+hardened,fptr,added,second landing check: fault wire,force 1,0,2,4,caught
+hardened,fptr,added,second landing check: fault wire,force 1,0,2,5,caught
+hardened,fptr,added,second landing check: fault wire,force 1,0,2,6,caught
+hardened,fptr,added,second landing check: fault wire,force 1,0,2,7,caught
+hardened,fptr,added,second landing check: fault wire,force 1,0,2,8,caught
+hardened,fptr,added,second landing check: fault wire,force 1,0,2,9,caught
+hardened,fptr,added,second landing check: fault wire,force 1,0,2,10,caught
+hardened,fptr,added,second landing check: fault wire,force 1,0,2,11,caught
+hardened,fptr,added,second landing check: fault wire,force 1,0,2,12,caught
 hardened,fptr,added,locked wire,force 0,0,1,0,caught
 hardened,fptr,added,locked wire,force 0,0,1,1,caught
 hardened,fptr,added,locked wire,force 0,0,1,2,caught

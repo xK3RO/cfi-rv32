@@ -13,7 +13,7 @@
 //
 // The core has two of these (step 3): code A uses the values above, code B
 // uses them swapped. A switches the first return check and the landing pads,
-// B switches the second return check. If they disagree, the core traps.
+// B switches the second checks. If they disagree, the core traps.
 //
 // ON and OFF differ in all 8 bits, so one flipped bit (or any 7) cannot turn
 // ON into OFF. All zeros and all ones both count as corrupted, because a

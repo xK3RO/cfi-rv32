@@ -2233,6 +2233,18 @@ module picorv32_cfi #(
 		.count      ()
 	);
 
+	// Second decode of returns and indirect jumps, straight from the
+	// instruction word (see rtl/cfi_jump_decode2.v). Used by both second checks.
+	wire cfi_ret_b, cfi_indirect_b;
+	cfi_jump_decode2 #(.COMPRESSED(COMPRESSED_ISA)) cfi_dec2 (
+		.clk        (clk),
+		.resetn     (resetn),
+		.load       (mem_do_rinst && mem_done),
+		.insn       (mem_rdata_latched),
+		.is_ret     (cfi_ret_b),
+		.is_indirect(cfi_indirect_b)
+	);
+
 	// Second return check, one cycle later (see rtl/cfi_return_check2.v).
 	// cfi_jump_now uses only the signals that make the core itself jump.
 	wire cfi_jump_now = cpu_state == cpu_state_fetch && latched_branch && latched_store;
@@ -2243,7 +2255,7 @@ module picorv32_cfi #(
 		.push_valid(cfi_push),
 		.push_addr (cpuregs_wrdata),
 		.jump_now  (cfi_jump_now),
-		.is_ret    (cfi_is_ret),
+		.is_ret    (cfi_ret_b),
 		.pc        (reg_pc),
 		.cfi_on    (cfi_on_b),
 		.fault     (cfi_ss2_fault)
@@ -2283,8 +2295,28 @@ module picorv32_cfi #(
 		.fault_cause  ()
 	);
 
+	// Second landing pad check, one cycle later (see rtl/cfi_landing_check2.v).
+	// decoder_trigger, instr_auipc and decoded_rd are the core's own signals
+	// for the instruction it is about to run.
+	wire cfi_lp2_fault;
+	cfi_landing_check2 cfi_lp2 (
+		.clk        (clk),
+		.resetn     (resetn),
+		.cfi_on     (cfi_on_b),
+		.jump_now   (cfi_jump_now),
+		.is_indirect(cfi_indirect_b),
+		.decoded_now(decoder_trigger),
+		.is_auipc   (instr_auipc),
+		.rd         (decoded_rd[4:0]),
+		.insn_label (mem_rdata_q[31:12]),
+		.pc_low     (reg_pc[1:0]),
+		.x7_write   (cpuregs_write && latched_rd == 7),
+		.x7_value   (cpuregs_wrdata[31:12]),
+		.fault      (cfi_lp2_fault)
+	);
+
 	// Any checker can raise the CFI fault; all go to cpu_state_trap.
-	assign cfi_fault = cfi_ss_fault | cfi_ss2_fault | cfi_lp_fault;
+	assign cfi_fault = cfi_ss_fault | cfi_ss2_fault | cfi_lp_fault | cfi_lp2_fault;
 
 	// Sticky two-rail lock: once a fault is seen, keep requesting the trap
 	// on every cycle until reset (see rtl/cfi_fault_lock.v).

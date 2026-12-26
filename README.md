@@ -45,6 +45,7 @@ All three builds use the same top file, RAM, pins and clock. Details are in [res
 - [x] Sticky fault lock added and checked on the EVN board (not glitched yet)
 - [x] 8-bit CFI enable code added: any single flipped bit keeps CFI on in simulation (not glitched yet)
 - [x] Every return checked twice, one cycle apart, against two separate copies (not glitched yet)
+- [x] Every landing pad checked twice, one cycle apart, with a second decode of the jump (not glitched yet)
 - [x] Stock core built in the same top file for a fair area comparison
 - [x] Simulated fault campaign, standard vs hardened: [results/sim_faults/tables.md](results/sim_faults/tables.md) (simulation only)
 - [ ] Clock glitching with a ChipWhisperer Husky

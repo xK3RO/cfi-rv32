@@ -13,8 +13,8 @@
 //   stored copy    return address          every bit inverted, own block RAM
 //   compared with  the target about to     reg_pc, the address the core
 //                  be loaded               really loaded
-//   "is this a     decoded in the jump     decoded one cycle earlier and
-//   return?"       cycle                   kept in a flip-flop
+//   "is this a     core's decoder, in      own decode of the instruction
+//   return?"       the jump cycle          word (cfi_jump_decode2.v)
 //   on/off         enable code A           enable code B (opposite bits)
 //
 // The second check raises its fault one cycle after the first one would. The
@@ -25,8 +25,8 @@
 // takes several cycles after the call, so the block RAM output is ready.
 //
 // NOT protected (still single points): push_valid and push_addr go to both
-// stacks, both faults meet in one cfi_fault wire on the way to the trap and
-// the lock, and landing pads are still checked only once.
+// stacks, and both faults meet in one cfi_fault wire on the way to the trap
+// and the lock.
 module cfi_return_check2 #(
     parameter DEPTH_LOG2 = 4,
     parameter DEPTH      = 1 << DEPTH_LOG2
@@ -36,7 +36,7 @@ module cfi_return_check2 #(
     input  wire        push_valid,  // a call is saving its return address
     input  wire [31:0] push_addr,
     input  wire        jump_now,    // the core is loading a jump target in this cycle
-    input  wire        is_ret,      // the decoded instruction is a return
+    input  wire        is_ret,      // the instruction doing the jump is a return
     input  wire [31:0] pc,          // reg_pc: holds the new address one cycle after jump_now
     input  wire        cfi_on,
     output reg         fault        // 1-cycle pulse

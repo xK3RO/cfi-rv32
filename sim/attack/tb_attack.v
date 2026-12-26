@@ -59,7 +59,7 @@ module tb_attack;
             end else if (mem_addr == 32'h2000_0000 && mem_wstrb != 0) begin
                 $display("\nDONE: CFI=%0d, faults=%0d, cycles=%0d", cfi_en, faults, cycles);
                 if (cfi_en && glitch == 2 && evil) $display("BYPASS (expected for GLITCH=2): without the lock, one missed trap let the attack through");
-                else if (cfi_en && glitch == 6 && evil) $display("BYPASS (expected for GLITCH=6): both return checks lost, attack got through");
+                else if (cfi_en && glitch == 6 && evil) $display("BYPASS (expected for GLITCH=6): both checks lost, attack got through");
                 else if (cfi_en) $display("FAIL: CFI on but the program finished (no trap)");
                 else if (evil) $display("PASS (expected for CFI=0): attack reached evil");
                 else           $display("FAIL: CFI off but evil never ran");
@@ -75,8 +75,8 @@ module tb_attack;
     //   1 = the core misses the trap on the fault's own clock edge;
     //       the lock should send it to trap one cycle later.
     //   2 = same, and the lock is switched off (how the core behaved
-    //       before the lock). The return attack is still caught by the second
-    //       return check one cycle later; the fptr attack gets through.
+    //       before the lock). Both attacks are still caught, by the second
+    //       checks one cycle later.
     initial begin
         if (!$value$plusargs("GLITCH=%d", glitch)) glitch = 0;
         if (glitch == 2) force cpu.cfi_locked = 1'b0;
@@ -100,13 +100,19 @@ module tb_attack;
             $display("GLITCH: decoded enable forced to 0 at cycle %0d", cycles);
         end
     end
-    // Lost return check (+GLITCH=5 or 6, CFI=1 only), for the whole run:
-    //   5 = the first check's fault is lost. The second check should catch a
-    //       bad return one cycle later.
-    //   6 = both checks' faults are lost: a bad return is expected to get through.
+    // Lost checks (+GLITCH=5 or 6, CFI=1 only), for the whole run:
+    //   5 = the first checks' faults are lost. The second checks should catch
+    //       both attacks one cycle later.
+    //   6 = all faults are lost: both attacks are expected to get through.
     initial begin
-        #1 if (glitch == 5 || glitch == 6) force cpu.cfi_ss_fault = 1'b0;
-        if (glitch == 6) force cpu.cfi_ss2_fault = 1'b0;
+        #1 if (glitch == 5 || glitch == 6) begin
+            force cpu.cfi_ss_fault = 1'b0;
+            force cpu.cfi_lp_fault = 1'b0;
+        end
+        if (glitch == 6) begin
+            force cpu.cfi_ss2_fault = 1'b0;
+            force cpu.cfi_lp2_fault = 1'b0;
+        end
     end
     always @(negedge clk) begin
         if (glitched == 1) begin release cpu.cfi_trap_req; glitched = 2; end

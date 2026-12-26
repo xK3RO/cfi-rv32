@@ -41,7 +41,7 @@ OFFSETS = range(0, 13)   # cycles after the trigger
 OUTCOMES = ["bypass", "odd", "caught", "done_no_evil", "crash"]
 
 # ---- fault list: (group, name, path in the design, bits) -------------------
-# Groups "cfi" and "core" are exactly the same list for both versions.
+# Groups "cfi", "core" and "fetch" are exactly the same list for both versions.
 FLIP_BOTH = [
     ("cfi", "first check: fault",      "cpu.cfi_ss.fault", 1),
     ("cfi", "first check: count",      "cpu.cfi_ss.count", 5),
@@ -62,6 +62,10 @@ FLIP_BOTH = [
     ("core", "reg_next_pc",    "cpu.reg_next_pc", 32),
     ("core", "reg_out",        "cpu.reg_out", 32),
     ("core", "alu_out_q",      "cpu.alu_out_q", 32),
+    # what the second landing pad check reads (it was added with step 4)
+    ("fetch", "decoder_trigger", "cpu.decoder_trigger", 1),
+    ("fetch", "instr_auipc",     "cpu.instr_auipc", 1),
+    ("fetch", "mem_rdata_q",     "cpu.mem_rdata_q", 32),
 ]
 FORCE_BOTH = [
     ("cfi", "push",                       "cpu.cfi_push"),
@@ -93,6 +97,11 @@ VERSIONS = {
             ("added", "second check: top_inv",   "cpu.cfi_ss2.top_inv", 32),
             ("added", "second check: ret_q",     "cpu.cfi_ss2.ret_q", 1),
             ("added", "second check: check_now", "cpu.cfi_ss2.check_now", 1),
+            ("added", "second decode: is_ret",      "cpu.cfi_dec2.is_ret", 1),
+            ("added", "second decode: is_indirect", "cpu.cfi_dec2.is_indirect", 1),
+            ("added", "second landing check: armed_n",   "cpu.cfi_lp2.armed_n", 1),
+            ("added", "second landing check: fault",     "cpu.cfi_lp2.fault", 1),
+            ("added", "second landing check: label_inv", "cpu.cfi_lp2.label_inv", 20),
             ("added", "lock_a", "cpu.cfi_lock.lock_a", 1),
             ("added", "lock_b", "cpu.cfi_lock.lock_b", 1),
         ],
@@ -102,6 +111,7 @@ VERSIONS = {
             ("added", "enable alarm",             "cpu.cfi_en_alarm"),
             ("added", "second check: jump",       "cpu.cfi_jump_now"),
             ("added", "second check: fault wire", "cpu.cfi_ss2_fault"),
+            ("added", "second landing check: fault wire", "cpu.cfi_lp2_fault"),
             ("added", "locked wire",              "cpu.cfi_locked"),
             ("added", "trap request wire",        "cpu.cfi_trap_req"),
         ],
@@ -324,6 +334,7 @@ def table(rows):
     lines = ["| Attack | Signals | Version | Faults | " + " | ".join(OUTCOMES) + " | attack succeeded |",
              "|---|---|---|" + "---|" * (len(OUTCOMES) + 2)]
     labels = {"cfi": "CFI logic (same list)", "core": "Core registers (same list)",
+              "fetch": "Fetch registers (same list)",
               "switch": "On/off switch", "added": "Added hardware"}
     for program, title in PROGRAMS.items():
         for group, label in labels.items():

@@ -20,7 +20,7 @@ if [ "$CFI" = "stock" ]; then
     DEF="$DEF -DSTOCK"
     SRC="../../third_party/picorv32/picorv32.v"
 else
-    SRC="../../rtl/picorv32_cfi.v ../../rtl/cfi_shadow_stack.v ../../rtl/cfi_shadow_stack_bram.v ../../rtl/cfi_landing_pad.v ../../rtl/cfi_fault_lock.v ../../rtl/cfi_enable_code.v"
+    SRC="../../rtl/picorv32_cfi.v ../../rtl/cfi_shadow_stack.v ../../rtl/cfi_shadow_stack_bram.v ../../rtl/cfi_landing_pad.v ../../rtl/cfi_fault_lock.v ../../rtl/cfi_enable_code.v ../../rtl/cfi_return_check2.v"
 fi
 yosys -q -l yosys_$NAME.log -p "read_verilog $DEF evn_cfi_top.v $SRC; synth_ice40 -top evn_cfi_top -json top_$NAME.json"
 nextpnr-ice40 --up5k --package sg48 --json top_$NAME.json --pcf evn.pcf --asc top_$NAME.asc --freq 12 -l pnr_$NAME.log -q

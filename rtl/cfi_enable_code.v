@@ -11,6 +11,10 @@
 //   1010_0101  ON   (every bit is the opposite of OFF)
 //   other      CFI stays on and "bad" goes high (corrupted: fail safe)
 //
+// The core has two of these (step 3): code A uses the values above, code B
+// uses them swapped. A switches the first return check and the landing pads,
+// B switches the second return check. If they disagree, the core traps.
+//
 // ON and OFF differ in all 8 bits, so one flipped bit (or any 7) cannot turn
 // ON into OFF. All zeros and all ones both count as corrupted, because a
 // fault that hits a whole register often leaves one of those two values.
@@ -27,17 +31,18 @@
 // NOT protected (still single points):
 // - enable_in during reset: if it is wrong for the whole load, a valid OFF
 //   code is stored.
-// - cfi_on, the decoded wire: forcing it to 0 at the moment of a check
-//   still skips that check. The code only protects the stored value.
-module cfi_enable_code (
+// - cfi_on, the decoded wire, if there is only one copy of this module. With
+//   two copies a wrong cfi_on shows up as a disagreement.
+module cfi_enable_code #(
+    parameter [7:0] CODE_OFF = 8'b0101_1010
+) (
     input  wire clk,
     input  wire resetn,
     input  wire enable_in,  // 1 = CFI on, 0 = off; only read during reset
     output wire cfi_on,     // 0 only if the code is exactly OFF
     output wire bad         // 1 if the code is neither ON nor OFF
 );
-    localparam [7:0] CODE_OFF = 8'b0101_1010;
-    localparam [7:0] CODE_ON  = 8'b1010_0101;
+    localparam [7:0] CODE_ON = ~CODE_OFF;
 
     reg  [7:0] code;
 

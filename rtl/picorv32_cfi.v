@@ -2181,7 +2181,9 @@ module picorv32_cfi #(
 	// The one-bit cfi_enable input is read only during reset and stored as
 	// an 8-bit code (see rtl/cfi_enable_code.v). Only the exact OFF code
 	// turns CFI off; a corrupted code keeps CFI on and trips the fault lock.
+	// Two copies with opposite bits: A (cfi_on) and B (cfi_on_b).
 	wire cfi_on, cfi_en_bad;
+	wire cfi_on_b, cfi_en_bad_b;
 	cfi_enable_code cfi_en (
 		.clk      (clk),
 		.resetn   (resetn),
@@ -2189,6 +2191,15 @@ module picorv32_cfi #(
 		.cfi_on   (cfi_on),
 		.bad      (cfi_en_bad)
 	);
+	cfi_enable_code #(.CODE_OFF(8'b1010_0101)) cfi_en_b (
+		.clk      (clk),
+		.resetn   (resetn),
+		.enable_in(cfi_enable),
+		.cfi_on   (cfi_on_b),
+		.bad      (cfi_en_bad_b)
+	);
+	// Corrupted code, or the two copies disagree: goes to the fault lock.
+	wire cfi_en_alarm = cfi_en_bad | cfi_en_bad_b | (cfi_on != cfi_on_b);
 
 	// ---------------- CFI shadow stack hookup ----------------
 	// A ret is JALR with rd = x0 and rs1 = x1 or x5 (both link registers).
@@ -2220,6 +2231,22 @@ module picorv32_cfi #(
 		.fault      (cfi_ss_fault),
 		.fault_cause(),
 		.count      ()
+	);
+
+	// Second return check, one cycle later (see rtl/cfi_return_check2.v).
+	// cfi_jump_now uses only the signals that make the core itself jump.
+	wire cfi_jump_now = cpu_state == cpu_state_fetch && latched_branch && latched_store;
+	wire cfi_ss2_fault;
+	cfi_return_check2 cfi_ss2 (
+		.clk       (clk),
+		.resetn    (resetn),
+		.push_valid(cfi_push),
+		.push_addr (cpuregs_wrdata),
+		.jump_now  (cfi_jump_now),
+		.is_ret    (cfi_is_ret),
+		.pc        (reg_pc),
+		.cfi_on    (cfi_on_b),
+		.fault     (cfi_ss2_fault)
 	);
 
 	// ---------------- CFI landing pad (Zicfilp) hookup ----------------
@@ -2256,16 +2283,16 @@ module picorv32_cfi #(
 		.fault_cause  ()
 	);
 
-	// Either checker can raise the CFI fault; both go to cpu_state_trap.
-	assign cfi_fault = cfi_ss_fault | cfi_lp_fault;
+	// Any checker can raise the CFI fault; all go to cpu_state_trap.
+	assign cfi_fault = cfi_ss_fault | cfi_ss2_fault | cfi_lp_fault;
 
 	// Sticky two-rail lock: once a fault is seen, keep requesting the trap
 	// on every cycle until reset (see rtl/cfi_fault_lock.v).
-	// A corrupted enable code also sets the lock (fail safe).
+	// A corrupted or disagreeing enable code also sets the lock (fail safe).
 	cfi_fault_lock cfi_lock (
 		.clk     (clk),
 		.resetn  (resetn),
-		.fault_in(cfi_fault | cfi_en_bad),
+		.fault_in(cfi_fault | cfi_en_alarm),
 		.locked  (cfi_locked)
 	);
 

@@ -10,6 +10,7 @@ On-board 12 MHz oscillator builds (`osc`), no external wires. LED colors read by
 | Function pointer | block RAM | purple | green | Dec 22 |
 | Return address | block RAM + fault lock | purple | green | Dec 24 |
 | Function pointer | block RAM + fault lock | purple | green | Dec 24 |
+| Function pointer | block RAM + fault lock + 8-bit enable | purple | green | Dec 24 |
 
 - Purple = red (CFI fault seen) + blue (CPU trapped): the attack was caught.
 - Green = the program ran to the end with no fault: the attack was not stopped.

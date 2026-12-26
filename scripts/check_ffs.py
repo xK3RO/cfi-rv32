@@ -6,7 +6,9 @@ nets, cells = cells["netnames"], cells["cells"]
 # every net bit that is the output (Q) of a flip-flop
 ff_out = {c["connections"]["Q"][0] for c in cells.values() if c["type"].startswith("SB_DFF")}
 ok = True
-for name, want in [("cpu.cfi_en.code", 8), ("cpu.cfi_lock.lock_a", 1), ("cpu.cfi_lock.lock_b", 1)]:
+for name, want in [("cpu.cfi_en.code", 8), ("cpu.cfi_en_b.code", 8),
+                   ("cpu.cfi_ss.fault", 1), ("cpu.cfi_ss2.fault", 1), ("cpu.cfi_ss2.count", 5),
+                   ("cpu.cfi_lock.lock_a", 1), ("cpu.cfi_lock.lock_b", 1)]:
     bits = nets[name]["bits"] if name in nets else []
     got = len(set(bits) & ff_out)      # set: two bits sharing one flip-flop count once
     good = got == want and len(bits) == want

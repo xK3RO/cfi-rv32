@@ -59,7 +59,7 @@ module tb_attack;
             end else if (mem_addr == 32'h2000_0000 && mem_wstrb != 0) begin
                 $display("\nDONE: CFI=%0d, faults=%0d, cycles=%0d", cfi_en, faults, cycles);
                 if (cfi_en && glitch == 2 && evil) $display("BYPASS (expected for GLITCH=2): without the lock, one missed trap let the attack through");
-                else if (cfi_en && glitch == 4 && evil) $display("BYPASS (expected for GLITCH=4): with a one-bit enable, one flipped bit turned CFI off");
+                else if (cfi_en && glitch == 6 && evil) $display("BYPASS (expected for GLITCH=6): both return checks lost, attack got through");
                 else if (cfi_en) $display("FAIL: CFI on but the program finished (no trap)");
                 else if (evil) $display("PASS (expected for CFI=0): attack reached evil");
                 else           $display("FAIL: CFI off but evil never ran");
@@ -75,7 +75,8 @@ module tb_attack;
     //   1 = the core misses the trap on the fault's own clock edge;
     //       the lock should send it to trap one cycle later.
     //   2 = same, and the lock is switched off (how the core behaved
-    //       before the lock), so the attack is expected to get through.
+    //       before the lock). The return attack is still caught by the second
+    //       return check one cycle later; the fptr attack gets through.
     initial begin
         if (!$value$plusargs("GLITCH=%d", glitch)) glitch = 0;
         if (glitch == 2) force cpu.cfi_locked = 1'b0;
@@ -85,9 +86,8 @@ module tb_attack;
     //   3 = flip one bit of the stored 8-bit enable code (+BIT=0..7, default 0).
     //       The code is then neither ON nor OFF, so CFI stays on and the
     //       lock sends the core to trap right away (fail safe).
-    //   4 = force the decoded enable wire to 0 (what one flipped bit did when
-    //       the enable was a single flip-flop), so the attack is expected to
-    //       get through. This wire is still a single point in the new design.
+    //   4 = force the first decoded enable wire to 0. The second enable code
+    //       disagrees, so the lock sends the core to trap right away.
     integer flip_bit = 0;
     initial if (!$value$plusargs("BIT=%d", flip_bit)) flip_bit = 0;
     always @(negedge clk) if (glitched == 0 && trig_rise >= 0 && (glitch == 3 || glitch == 4)) begin
@@ -100,9 +100,17 @@ module tb_attack;
             $display("GLITCH: decoded enable forced to 0 at cycle %0d", cycles);
         end
     end
+    // Lost return check (+GLITCH=5 or 6, CFI=1 only), for the whole run:
+    //   5 = the first check's fault is lost. The second check should catch a
+    //       bad return one cycle later.
+    //   6 = both checks' faults are lost: a bad return is expected to get through.
+    initial begin
+        #1 if (glitch == 5 || glitch == 6) force cpu.cfi_ss_fault = 1'b0;
+        if (glitch == 6) force cpu.cfi_ss2_fault = 1'b0;
+    end
     always @(negedge clk) begin
         if (glitched == 1) begin release cpu.cfi_trap_req; glitched = 2; end
-        if (glitch > 0 && glitched == 0 && cfi_fault) begin
+        if ((glitch == 1 || glitch == 2) && glitched == 0 && cfi_fault) begin
             force cpu.cfi_trap_req = 1'b0;     // this edge misses the trap
             glitched = 1;
             $display("GLITCH: trap request blocked for the edge after cycle %0d", cycles);
@@ -114,6 +122,8 @@ module tb_attack;
             $display("\nPASS: CFI caught the attack (fault at cycle %0d, +%0d after trig; trap at cycle %0d)", fault_cycle, fault_cycle - trig_rise, cycles);
         else if (cfi_en && glitch == 3 && !evil && cpu.cfi_on === 1'b1)
             $display("\nPASS (expected for GLITCH=3): corrupted enable code, CFI stayed on and the core trapped at cycle %0d (+%0d after trig), before the attack", cycles, cycles - trig_rise);
+        else if (cfi_en && glitch == 4 && !evil && cpu.cfi_locked)
+            $display("\nPASS (expected for GLITCH=4): the two enable codes disagree, the core trapped at cycle %0d (+%0d after trig), before the attack", cycles, cycles - trig_rise);
         else
             $display("\nFAIL: unexpected trap at cycle %0d (CFI=%0d, faults=%0d)", cycles, cfi_en, faults);
         $finish;

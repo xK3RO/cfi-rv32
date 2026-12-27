@@ -11,9 +11,10 @@ On-board 12 MHz oscillator builds (`osc`), no external wires. LED colors read by
 | Return address | block RAM + fault lock | purple | green | Dec 24 |
 | Function pointer | block RAM + fault lock | purple | green | Dec 24 |
 | Function pointer | block RAM + fault lock + 8-bit enable | purple | green | Dec 24 |
+| Function pointer | block RAM, fully hardened (steps 1 to 4, f9b8cb3) | purple | green | Dec 25 |
 
 - Purple = red (CFI fault seen) + blue (CPU trapped): the attack was caught.
 - Green = the program ran to the end with no fault: the attack was not stopped.
-- The Dec 24 runs show the fault lock (10d9f15) does not change normal behavior. They do not test it against glitches yet.
+- The Dec 24 and Dec 25 runs show the hardening does not change normal behavior. They do not test it against glitches yet.
 
 Rebuild with `fpga/attack/build.sh <on|off> <attack|fptr> osc <bram|ff>`.

@@ -1,0 +1,24 @@
+# Run from this folder: sby -f switch.sby
+# prove = the asserts hold for runs of any length (not just a fixed number of cycles)
+# cover = both cover points can really happen
+[tasks]
+prove
+cover
+
+[options]
+prove: mode prove
+cover: mode cover
+cover: depth 20
+
+[engines]
+prove: abc pdr
+cover: smtbmc
+
+[script]
+read -formal cfi_enable_code.v cfi_fault_lock.v switch_formal.v
+prep -top switch_formal
+
+[files]
+../../rtl/cfi_enable_code.v
+../../rtl/cfi_fault_lock.v
+switch_formal.v

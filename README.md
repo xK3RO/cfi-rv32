@@ -45,6 +45,7 @@ The hardened version has more signals, so it gets more runs. The full list, incl
 | `firmware/` | Test programs for the two attacks |
 | `sim/` | Simulation testbenches (Icarus Verilog, cocotb) |
 | `fpga/` | FPGA builds for the EVN board (Yosys, nextpnr, icestorm) |
+| `formal/` | Formal proofs (SymbiYosys) |
 | `results/` | Measured area, speed and hardware results |
 
 ## Status
@@ -60,7 +61,8 @@ The hardened version has more signals, so it gets more runs. The full list, incl
 - [x] Simulated fault campaign, standard vs hardened: [results/sim_faults/tables.md](results/sim_faults/tables.md) (simulation only)
 - [ ] Clock glitching with a ChipWhisperer Husky
 - [ ] Hardened check, tested with the same glitches
-- [ ] Power measurements and formal proof
+- [x] First formal proof: no fault that flips 1 to 15 of the 16 stored switch bits can silently turn CFI off ([formal/cfi_switch](formal/cfi_switch))
+- [ ] Power measurements, and formal proofs of the other hardened checks
 
 ## Credits
 

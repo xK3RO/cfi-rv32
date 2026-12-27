@@ -39,6 +39,9 @@ module cfi_enable_code #(
     input  wire clk,
     input  wire resetn,
     input  wire enable_in,  // 1 = CFI on, 0 = off; only read during reset
+`ifdef FORMAL
+    input  wire [7:0] flip, // proof only (formal/cfi_switch): stored bits to flip
+`endif
     output wire cfi_on,     // 0 only if the code is exactly OFF
     output wire bad         // 1 if the code is neither ON nor OFF
 );
@@ -53,6 +56,10 @@ module cfi_enable_code #(
     always @(posedge clk)
         if (!resetn)
             code <= {says_on[6:0], enable_in} ^ CODE_OFF;
+`ifdef FORMAL
+        else
+            code <= code ^ flip;
+`endif
 
     assign cfi_on = (code != CODE_OFF);
     assign bad    = (code != CODE_OFF) && (code != CODE_ON);

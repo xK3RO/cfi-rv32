@@ -20,7 +20,8 @@
 module cfi_fault_lock (
     input  wire clk,
     input  wire resetn,
-    input  wire fault_in,   // 1-cycle fault pulse from the shadow stack / landing pad
+    input  wire fault_a,    // faults from the first checks
+    input  wire fault_b,    // faults from the second checks
     output wire locked      // 1 = a fault happened (or the lock is corrupted)
 );
     reg lock_a, lock_b;
@@ -29,9 +30,9 @@ module cfi_fault_lock (
         if (!resetn) begin
             lock_a <= 1'b0;     // OK state
             lock_b <= 1'b1;
-        end else if (fault_in) begin
-            lock_a <= 1'b1;     // locked: stays until reset
-            lock_b <= 1'b0;
+        end else begin
+            if (fault_a) lock_a <= 1'b1;    // stays until reset
+            if (fault_b) lock_b <= 1'b0;
         end
     end
 

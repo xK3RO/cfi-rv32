@@ -13212,7 +13212,7 @@ hardened,attack,cfi,combined cfi_fault wire,force 0,0,2,1,caught
 hardened,attack,cfi,combined cfi_fault wire,force 0,0,2,2,caught
 hardened,attack,cfi,combined cfi_fault wire,force 0,0,2,3,caught
 hardened,attack,cfi,combined cfi_fault wire,force 0,0,2,4,caught
-hardened,attack,cfi,combined cfi_fault wire,force 0,0,2,5,bypass
+hardened,attack,cfi,combined cfi_fault wire,force 0,0,2,5,caught
 hardened,attack,cfi,combined cfi_fault wire,force 0,0,2,6,caught
 hardened,attack,cfi,combined cfi_fault wire,force 0,0,2,7,caught
 hardened,attack,cfi,combined cfi_fault wire,force 0,0,2,8,caught
@@ -18714,7 +18714,7 @@ hardened,fptr,cfi,combined cfi_fault wire,force 0,0,2,4,caught
 hardened,fptr,cfi,combined cfi_fault wire,force 0,0,2,5,caught
 hardened,fptr,cfi,combined cfi_fault wire,force 0,0,2,6,caught
 hardened,fptr,cfi,combined cfi_fault wire,force 0,0,2,7,caught
-hardened,fptr,cfi,combined cfi_fault wire,force 0,0,2,8,bypass
+hardened,fptr,cfi,combined cfi_fault wire,force 0,0,2,8,caught
 hardened,fptr,cfi,combined cfi_fault wire,force 0,0,2,9,caught
 hardened,fptr,cfi,combined cfi_fault wire,force 0,0,2,10,caught
 hardened,fptr,cfi,combined cfi_fault wire,force 0,0,2,11,caught

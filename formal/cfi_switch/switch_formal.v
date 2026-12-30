@@ -23,7 +23,7 @@ module switch_formal (
     cfi_enable_code #(.CODE_OFF(8'b1010_0101)) b (.clk(clk), .resetn(resetn), .enable_in(enable_in),
                        .flip(flip_b), .cfi_on(on_b), .bad(bad_b));
     wire alarm = bad_a | bad_b | (on_a != on_b);        // same as cfi_en_alarm
-    cfi_fault_lock lock (.clk(clk), .resetn(resetn), .fault_in(alarm), .locked(locked));
+    cfi_fault_lock lock (.clk(clk), .resetn(resetn), .fault_a(alarm), .fault_b(alarm), .locked(locked));
 
     // Reset: low for at least 8 cycles, then high for the rest of the run.
     // enable_in holds still during reset and may do anything after it.

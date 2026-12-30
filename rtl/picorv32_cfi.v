@@ -2324,7 +2324,8 @@ module picorv32_cfi #(
 	cfi_fault_lock cfi_lock (
 		.clk     (clk),
 		.resetn  (resetn),
-		.fault_in(cfi_fault | cfi_en_alarm),
+		.fault_a (cfi_ss_fault | cfi_lp_fault | cfi_en_alarm),
+		.fault_b (cfi_ss2_fault | cfi_lp2_fault | cfi_en_alarm),
 		.locked  (cfi_locked)
 	);
 

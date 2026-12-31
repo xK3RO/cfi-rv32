@@ -24,9 +24,9 @@ Both test attacks are caught on the iCE40UP5K-B-EVN board. With CFI off, both su
 | Stock PicoRV32 | 1952 | 12 | 25.47 MHz |
 | CFI, shadow stack in flip-flops | 3034 | 12 | 23.35 MHz |
 | CFI, shadow stack in block RAM ("standard") | 2156 | 14 | 27.07 MHz |
-| Hardened CFI (before the split lock) | 2346 | 16 | 27.30 MHz |
+| Hardened CFI | 2343 | 16 | 27.07 MHz |
 
-All builds use the same RAM, pins and clock. Hardening costs about 8.8% more logic cells than standard CFI. Details are in [results/](results/).
+All builds use the same RAM, pins and clock. Hardening costs about 8.7% more logic cells than standard CFI. Details are in [results/](results/).
 
 Simulated faults, one wrong signal per run (simulation only, not real glitches). Number of runs where the attack still succeeded:
 

@@ -22,6 +22,9 @@ module cfi_fault_lock (
     input  wire resetn,
     input  wire fault_a,    // faults from the first checks
     input  wire fault_b,    // faults from the second checks
+`ifdef FORMAL
+    input  wire [1:0] flip, // proof only (formal/): {lock_b, lock_a} bits to flip
+`endif
     output wire locked      // 1 = a fault happened (or the lock is corrupted)
 );
     reg lock_a, lock_b;
@@ -33,6 +36,10 @@ module cfi_fault_lock (
         end else begin
             if (fault_a) lock_a <= 1'b1;    // stays until reset
             if (fault_b) lock_b <= 1'b0;
+`ifdef FORMAL
+            if (flip[0]) lock_a <= !(lock_a | fault_a);
+            if (flip[1]) lock_b <= !(lock_b & !fault_b);
+`endif
         end
     end
 

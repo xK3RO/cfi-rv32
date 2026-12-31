@@ -62,6 +62,7 @@ The hardened version has more signals, so it gets more runs. The full list, incl
 - [ ] Clock glitching with a ChipWhisperer Husky
 - [ ] Hardened check, tested with the same glitches
 - [x] First formal proof: no fault that flips 1 to 15 of the 16 stored switch bits can silently turn CFI off ([formal/cfi_switch](formal/cfi_switch))
+- [x] Second formal proof: once both checks have seen a fault, flipping either stored lock bit cannot unlock the core ([formal/fault_lock](formal/fault_lock))
 - [ ] Power measurements, and formal proofs of the other hardened checks
 
 ## Credits

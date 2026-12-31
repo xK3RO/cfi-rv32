@@ -1,0 +1,23 @@
+# Run from this folder: sby -f lock.sby
+# prove = the asserts hold for runs of any length (not just a fixed number of cycles)
+# cover = both cover points can really happen
+[tasks]
+prove
+cover
+
+[options]
+prove: mode prove
+cover: mode cover
+cover: depth 20
+
+[engines]
+prove: abc pdr
+cover: smtbmc
+
+[script]
+read -formal cfi_fault_lock.v lock_formal.v
+prep -top lock_formal
+
+[files]
+../../rtl/cfi_fault_lock.v
+lock_formal.v

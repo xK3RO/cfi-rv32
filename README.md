@@ -37,6 +37,15 @@ Simulated faults, one wrong signal per run (simulation only, not real glitches).
 
 The hardened version has more signals, so it gets more runs. The full list, including every fault that worked, is in [results/sim_faults/tables.md](results/sim_faults/tables.md).
 
+Two simulated faults per run (simulation only). This is a random sample of 20,000 pairs per number, not every pair:
+
+| Attack | Standard CFI | Hardened CFI, same pairs | Hardened CFI, pairs from all its signals |
+|---|---|---|---|
+| Overwritten return address | 714 | 0 | 5 |
+| Overwritten function pointer | 593 | 1 | 11 |
+
+So two faults at once can still beat the hardened version. The pairs that did are listed in [results/sim_faults/two_faults.md](results/sim_faults/two_faults.md). These counts depend on how the pairs are drawn, so they are not the chance that a real glitch works.
+
 ## Repository layout
 
 | Folder | Contents |

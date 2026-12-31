@@ -26,8 +26,14 @@ don't-care values are 0 and the shadow stack memories start at 0, in both
 versions, and a run is rejected if X still reaches a return check.
 
 usage: python3 run_campaign.py       (needs iverilog, and sim/attack/build/*.hex)
+       python3 run_campaign.py --two-faults      two faults in every run
+
+With --two-faults, every run gets two faults on two different signals, each with
+its own start cycle. There are far too many pairs to try all of them, so PAIRS
+random pairs are drawn (fixed seed, so the same pairs every time). Every signal
+is equally likely, however many bits it has. Results go to two_faults.md.
 """
-import csv, os, re, subprocess
+import csv, math, os, random, re, subprocess, sys
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 
@@ -38,6 +44,7 @@ OUT = os.path.join(ROOT, "results", "sim_faults")
 STANDARD = "d08ba76"     # last commit before any hardening
 PROGRAMS = {"attack": "return address", "fptr": "function pointer"}
 OFFSETS = range(0, 13)   # cycles after the trigger
+PAIRS = 20000            # two-fault runs per attack and per row of the table
 OUTCOMES = ["bypass", "odd", "caught", "done_no_evil", "crash"]
 
 # ---- fault list: (group, name, path in the design, bits) -------------------
@@ -128,8 +135,16 @@ module tb_campaign;
     reg clk = 0, resetn = 0;
     always #5 clk = ~clk;
 
-    // The fault of this run. kind: 0 = none, 1 = flip, 2 = force to 0, 3 = force to 1
-    integer index, bit_no, kind, length, offset;
+    // The two faults of this run, 5 numbers each: index, bit_no, kind, length, offset.
+    // kind: 0 = none, 1 = flip, 2 = force to 0, 3 = force to 1
+    integer fault [0:9];
+    integer index, bit_no, kind, length, offset;    // the one being put in now
+    task pick(input integer n);
+        begin
+            index = fault[5*n]; bit_no = fault[5*n+1]; kind = fault[5*n+2];
+            length = fault[5*n+3]; offset = fault[5*n+4];
+        end
+    endtask
 
     // Stands in for the enable flip-flop of the EVN top (standard version).
     reg enable_ff = 1;
@@ -156,7 +171,8 @@ module tb_campaign;
         mem_ready <= 0;
         if (since_trig >= 0) since_trig <= since_trig + 1;
         if (resetn && @REPORTED@ === 1'b1) reported <= 1;
-        if (resetn && (@COMPARED@) === 1'bx) $display("UNKNOWN %0d %0d %0d %0d %0d", index, bit_no, kind, length, offset);
+        if (resetn && (@COMPARED@) === 1'bx) $display("UNKNOWN %0d %0d %0d %0d %0d + %0d %0d %0d %0d %0d",
+            fault[0], fault[1], fault[2], fault[3], fault[4], fault[5], fault[6], fault[7], fault[8], fault[9]);
         if (resetn && trap && !trapped) begin trapped <= 1; trap_at <= since_trig; end
         if (resetn && mem_valid && !mem_ready && !trapped && !trap && !done) begin
             if (mem_addr < 32'h1000) begin
@@ -193,7 +209,7 @@ module tb_campaign;
         endcase
     endtask
 
-    integer i, wait_cycles, listfile, got;
+    integer i, n, last, wait_cycles, listfile, got;
     task run;
         begin
             resetn = 0; enable_ff = 1;
@@ -205,25 +221,34 @@ module tb_campaign;
             trig = 0; evil = 0; done = 0; reported = 0; trapped = 0;
             since_trig = -1; trap_at = -1; wait_cycles = 0;
             resetn = 1;
-            // The fault is put in on the falling edge, so the next rising
-            // edge is the first one that sees it.
-            while (since_trig < offset && wait_cycles < 200) begin
-                @(negedge clk) wait_cycles = wait_cycles + 1;
+            // Faults are put in on the falling edge, so the next rising edge is
+            // the first one that sees them.
+            last = 0;
+            for (n = 0; n < 2; n = n + 1) begin
+                pick(n);
+                if (offset + length > last) last = offset + length;
             end
-            if (kind == 1) flip;
-            if (kind >= 2) begin
-                force_on;
-                repeat (length) @(negedge clk);
-                force_off;
+            while (since_trig < last && wait_cycles < 200) begin
+                @(negedge clk) wait_cycles = wait_cycles + 1;
+                for (n = 0; n < 2; n = n + 1) begin
+                    pick(n);
+                    if (kind >= 2 && since_trig == offset + length) force_off;
+                    if (kind == 1 && since_trig == offset) flip;
+                    if (kind >= 2 && since_trig == offset) force_on;
+                end
             end
             wait_cycles = 0;
             while (!evil && !done && wait_cycles < 100) begin
                 @(negedge clk) wait_cycles = wait_cycles + 1;
                 if (trapped && wait_cycles < 97) wait_cycles = 97;  // nothing more can happen
             end
-            $display("RUN %0d %0d %0d %0d %0d %0d %0d %0d %0d %0d", index, bit_no, kind, length, offset,
-                     evil, reported, trapped, done, trap_at);
+            for (n = 0; n < 10; n = n + 1) $write("%0d ", fault[n]);
+            $display("RUN %0d %0d %0d %0d %0d", evil, reported, trapped, done, trap_at);
         end
+    endtask
+
+    task read_faults;
+        for (n = 0; n < 10; n = n + 1) got = $fscanf(listfile, "%d", fault[n]);
     endtask
 
     initial begin
@@ -231,10 +256,10 @@ module tb_campaign;
         $readmemh(hexfile, program_hex);
         if (!$value$plusargs("LIST=%s", hexfile)) $finish;
         listfile = $fopen(hexfile, "r");
-        got = $fscanf(listfile, "%d %d %d %d %d", index, bit_no, kind, length, offset);
-        while (got == 5) begin
+        read_faults;
+        while (got == 1) begin
             run;
-            got = $fscanf(listfile, "%d %d %d %d %d", index, bit_no, kind, length, offset);
+            read_faults;
         end
         $finish;
     end
@@ -288,14 +313,37 @@ def build(version):
     return vvp
 
 
+NONE = (0, 0, 0, 0, 0)       # no fault
+
+
 def fault_list(version):
     v = VERSIONS[version]
-    runs = [(0, 0, 0, 0, 0)]                                   # no fault, first
+    runs = [NONE]                                              # no fault, first
     for i, (_, _, _, bits) in enumerate(v["flip"]):
         runs += [(i, b, 1, 0, t) for b in range(bits) for t in OFFSETS]
     for i in range(len(v["force"])):
         runs += [(i, 0, kind, n, t) for kind in (2, 3) for n in (1, 2) for t in OFFSETS]
-    return runs + [(0, 0, 0, 0, 0)]                            # no fault, again at the end
+    return [run + NONE for run in runs + [NONE]]               # no fault, again at the end
+
+
+def pair_list(version, same_list):
+    """PAIRS random pairs of faults on two different signals.
+
+    same_list = only signals that exist in both versions. Then both versions get
+    exactly the same pairs.
+    """
+    v = VERSIONS[version]
+    flips  = [i for i, f in enumerate(v["flip"])  if not same_list or f in FLIP_BOTH]
+    forces = [i for i, f in enumerate(v["force"]) if not same_list or f in FORCE_BOTH]
+    signals = [("flip", i) for i in flips] + [("force", i) for i in forces]
+    rng = random.Random(1)
+    def one(signal):
+        how, i = signal
+        if how == "flip":
+            return (i, rng.randrange(v["flip"][i][3]), 1, 0, rng.choice(OFFSETS))
+        return (i, 0, rng.choice((2, 3)), rng.choice((1, 2)), rng.choice(OFFSETS))
+    pairs = [one(a) + one(b) for a, b in (rng.sample(signals, 2) for _ in range(PAIRS))]
+    return [NONE + NONE] + pairs + [NONE + NONE]
 
 
 def outcome(evil, reported, trapped, done):
@@ -306,23 +354,29 @@ def outcome(evil, reported, trapped, done):
     return "done_no_evil" if done else "crash"
 
 
-def campaign(version, program, vvp):
-    v, runs = VERSIONS[version], fault_list(version)
-    list_file = os.path.join(BUILD, f"{version}_{program}.txt")
+def simulate(version, program, vvp, runs, name):
+    """Run a list of faults. Returns (the faults, evil, reported, trapped, done, trap_at) for each."""
+    list_file = os.path.join(BUILD, f"{version}_{program}_{name}.txt")
     with open(list_file, "w") as f:
         f.writelines(" ".join(map(str, r)) + "\n" for r in runs)
     hexfile = os.path.join(ROOT, "sim", "attack", "build", f"{program}.hex")
     lines = sh("vvp", "-n", vvp, f"+HEX={hexfile}", f"+LIST={list_file}").splitlines()
     unknown = [l for l in lines if l.startswith("UNKNOWN")]
     assert not unknown, f"X reached a return check: {unknown[:5]}"
-    out = [list(map(int, l.split()[1:])) for l in lines if l.startswith("RUN ")]
-    assert [tuple(o[:5]) for o in out] == runs, "the simulator did not run the whole list"
+    out = [tuple(map(int, l.replace("RUN ", "").split())) for l in lines if "RUN " in l]
+    assert [o[:10] for o in out] == runs, "the simulator did not run the whole list"
     clean = out[0]
     assert clean == out[-1], "the no-fault run changed: a fault leaked into the next run"
-    assert outcome(*clean[5:9]) == "caught", "the attack is not caught without faults"
-    print(f"{version:9} {program:7} {len(runs) - 2} faults; no fault: trap {clean[9]} cycles after trigger")
-    rows = []
-    for index, bit, kind, length, offset, evil, reported, trapped, done, trap_at in out[1:-1]:
+    assert outcome(*clean[10:14]) == "caught", "the attack is not caught without faults"
+    print(f"{version:9} {program:7} {len(runs) - 2} {name}; no fault: trap {clean[14]} cycles after trigger")
+    return out[1:-1]
+
+
+def campaign(version, program, vvp):
+    v, rows = VERSIONS[version], []
+    for run in simulate(version, program, vvp, fault_list(version), "faults"):
+        index, bit, kind, length, offset = run[:5]
+        evil, reported, trapped, done, trap_at = run[10:]
         group, name = v["flip" if kind == 1 else "force"][index][:2]
         rows.append({"version": version, "program": program, "group": group, "signal": name,
                      "fault": ["", "flip", "force 0", "force 1"][kind], "bit": bit, "cycles": length,
@@ -359,10 +413,52 @@ def successes(rows):
     return lines
 
 
+def interval(k, n):
+    """95% confidence interval (Wilson) for k successes in n runs, in percent."""
+    z, p = 1.96, k / n
+    middle, half = p + z*z/(2*n), z * math.sqrt(p*(1-p)/n + z*z/(4*n*n))
+    return f"{100*max(0, middle-half)/(1+z*z/n):.2f} to {100*(middle+half)/(1+z*z/n):.2f}%"
+
+
+def two_faults(vvps):
+    samples = [("standard", True), ("hardened", True), ("hardened", False)]
+    jobs = [(program, version, same) for program in PROGRAMS for version, same in samples]
+    with ThreadPoolExecutor(os.cpu_count()) as pool:
+        results = list(pool.map(lambda j: simulate(j[1], j[0], vvps[j[1]], pair_list(j[1], j[2]),
+                                                   "pairs_same_list" if j[2] else "pairs_all"), jobs))
+    lines = ["| Attack | Signals drawn from | Version | Pairs | attack succeeded | Rate | 95% interval |", "|---|---|---|---|---|---|---|"]
+    pairs = Counter()
+    for (program, version, same), out in zip(jobs, results):
+        wins = [run for run in out if run[10]]              # attacker code ran
+        lines.append(f"| {PROGRAMS[program]} | {'same list' if same else 'all hardened signals'} | {version} | {len(out)} | {len(wins)} | "
+                     f"{100*len(wins)/len(out):.2f}% | {interval(len(wins), len(out))} |")
+        if version == "hardened":
+            for run in wins:
+                both = sorted(VERSIONS[version]["flip" if f[2] == 1 else "force"][f[0]][1] + ["", " flip", " force 0", " force 1"][f[2]]
+                              for f in (run[:5], run[5:10]))
+                pairs[(PROGRAMS[program], *both)] += 1
+    found = ["| Attack | First signal | Second signal | Successes |", "|---|---|---|---|"]
+    found += ["| " + " | ".join(key) + f" | {n} |" for key, n in sorted(pairs.items(), key=lambda x: (x[0][0], -x[1], x[0]))]
+    with open(os.path.join(OUT, "two_faults.md"), "w") as f:
+        f.write("# Two simulated faults per run (simulation only, not hardware glitching)\n\n"
+                f"Made by `sim/campaign/run_campaign.py --two-faults`. Standard = commit {STANDARD}. "
+                "Hardened = `rtl/` at the commit that contains this file.\n\n"
+                f"This is a random sample, not every pair: {PAIRS} pairs per row, fixed seed. \"Same list\" rows use exactly the "
+                "same pairs on both versions, only on signals that both versions have. The other rows also draw from the "
+                "hardware that hardening added. One fault is often enough on the standard version, so many of its pairs "
+                "succeed because of only one of the two. The rates depend on how the pairs are drawn, so they are not the chance that a "
+                "real glitch works.\n\n## Results\n\n" + "\n".join(lines) +
+                "\n\n## Pairs that beat the hardened version (both hardened samples together)\n\n" + "\n".join(found) + "\n")
+    print("\n".join(lines))
+    print("wrote results/sim_faults/two_faults.md")
+
+
 def main():
     os.makedirs(BUILD, exist_ok=True)
     os.makedirs(OUT, exist_ok=True)
     vvps = {version: build(version) for version in VERSIONS}
+    if "--two-faults" in sys.argv:
+        return two_faults(vvps)
     jobs = [(version, program) for version in VERSIONS for program in PROGRAMS]
     with ThreadPoolExecutor(4) as pool:        # the four simulations run side by side
         results = pool.map(lambda j: campaign(*j, vvps[j[0]]), jobs)

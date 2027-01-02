@@ -2211,7 +2211,15 @@ module picorv32_cfi #(
 
 	// Pop and check: the first fetch cycle after a taken JALR, when the
 	// core is about to jump to the target. Same target math as next_pc.
-	wire cfi_pop = resetn && cpu_state == cpu_state_fetch && latched_branch && latched_store && cfi_is_ret;
+	// latched_stalu: only a JALR jump sets it (a taken conditional branch
+	// does not). It is needed because during a branch the core already
+	// fetches and decodes the next instruction, then throws it away if the
+	// branch is taken. If that thrown-away instruction is a ret, instr_jalr
+	// and decoded_rs1 describe the ret, not the branch, and without this
+	// the branch would be checked as a return (a false alarm). A wrong
+	// latched_stalu also changes where the core itself jumps (next_pc uses
+	// it), so it is one of the signals that make the jump, like latched_branch.
+	wire cfi_pop = resetn && cpu_state == cpu_state_fetch && latched_branch && latched_store && latched_stalu && cfi_is_ret;
 	wire [31:0] cfi_target = (latched_stalu ? alu_out_q : reg_out) & ~32'd1;
 
 	wire cfi_ss_fault;
@@ -2246,8 +2254,9 @@ module picorv32_cfi #(
 	);
 
 	// Second return check, one cycle later (see rtl/cfi_return_check2.v).
-	// cfi_jump_now uses only the signals that make the core itself jump.
-	wire cfi_jump_now = cpu_state == cpu_state_fetch && latched_branch && latched_store;
+	// cfi_jump_now uses only the signals that make the core itself jump
+	// (latched_stalu: only JALR jumps, see cfi_pop above).
+	wire cfi_jump_now = cpu_state == cpu_state_fetch && latched_branch && latched_store && latched_stalu;
 	wire cfi_ss2_fault;
 	cfi_return_check2 cfi_ss2 (
 		.clk       (clk),
@@ -2264,9 +2273,9 @@ module picorv32_cfi #(
 	// ---------------- CFI landing pad (Zicfilp) hookup ----------------
 	// An indirect jump is JALR whose rs1 is not x1/x5 (returns, checked by the
 	// shadow stack) and not x7 (reserved for software-checked jumps).
-	// Same timing as cfi_pop: first fetch cycle after the taken JALR.
+	// Same timing and same latched_stalu reason as cfi_pop.
 	wire cfi_is_indirect = instr_jalr && decoded_rs1 != 1 && decoded_rs1 != 5 && decoded_rs1 != 7;
-	wire cfi_lp_jump = resetn && cpu_state == cpu_state_fetch && latched_branch && latched_store && cfi_is_indirect;
+	wire cfi_lp_jump = resetn && cpu_state == cpu_state_fetch && latched_branch && latched_store && latched_stalu && cfi_is_indirect;
 
 	// The instruction word arriving from memory for the next fetch.
 	wire cfi_lp_fetch = mem_do_rinst && mem_done;

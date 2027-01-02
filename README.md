@@ -46,6 +46,19 @@ Two simulated faults per run (simulation only). This is a random sample of 20,00
 
 So two faults at once can still beat the hardened version. The pairs that did are listed in [results/sim_faults/two_faults.md](results/sim_faults/two_faults.md). These counts depend on how the pairs are drawn, so they are not the chance that a real glitch works.
 
+A normal program with no attack (simulation only, 1 small C program, not a standard benchmark). It checks for false alarms and counts clock cycles:
+
+| Core | Result | Cycles | vs stock |
+|---|---|---|---|
+| Stock PicoRV32, program without landing pads | right answer | 85445 | baseline |
+| Stock PicoRV32, same program with landing pads | right answer | 90465 | +5.88% |
+| Standard CFI (before the fix below) | false alarm | - | - |
+| Hardened CFI, CFI on | right answer, no fault | 90465 | +5.88% |
+
+The CFI hardware adds no clock cycles. The whole +5.88% comes from the 941 landing pad instructions the compiler added, and stock PicoRV32 pays the same cost running the same binary. This number depends on how many small functions a program calls.
+
+The test found a false alarm in both CFI versions: when a conditional branch is taken and the next instruction in memory is a return or an indirect jump, the core has already decoded that instruction, and CFI checked the branch as if it were that instruction. The fix checks only jumps made by JALR. The simulated fault results above did not change with the fix. Details: [results/normal_program.md](results/normal_program.md). The logic cell and Fmax numbers above are from before the fix.
+
 ## Repository layout
 
 | Folder | Contents |
@@ -72,6 +85,7 @@ So two faults at once can still beat the hardened version. The pairs that did ar
 - [ ] Hardened check, tested with the same glitches
 - [x] First formal proof: no fault that flips 1 to 15 of the 16 stored switch bits can silently turn CFI off ([formal/cfi_switch](formal/cfi_switch))
 - [x] Second formal proof: once both checks have seen a fault, flipping either stored lock bit cannot unlock the core ([formal/fault_lock](formal/fault_lock))
+- [x] Normal program with no attack: no false alarms after the branch fix, CFI hardware adds 0 cycles (simulation only)
 - [ ] Power measurements, and formal proofs of the other hardened checks
 
 ## Credits
